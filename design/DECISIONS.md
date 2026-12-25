@@ -31,6 +31,13 @@ Owner: "we need currently only UI templates not application." Consequences:
 - Everything else stands: colour system, type, screens table, C/A/K bindings, copy rules, content lock, audit gates.
 - Overrides D1's scaffold and `PROMPT.md` stage 3 for this pass only.
 
+## D8 — Second-pass template analysis after the 3/10 test run · **2026-12-25**
+
+The first run of the prompt produced good pages but rated **3/10**. Root cause found: the first-pass research analysed the three references' *write-ups*, not their *pages*. This pass cloned `satnaing/shadcn-admin` and `shadcnstore/chronicle`, read every route and the key source files (overview page, users page + sheet, widget/page-header/stat-card/query-state primitives, tasks table with URL state, settings sub-nav), and wrote `design/TEMPLATE-ANALYSIS.md`: full screen inventories, card-by-card anatomy, the ten DNA rules, and the page-in-page inventory. Consequences:
+
+- `PROMPT.md` rewritten: §4 is now **component contracts** (PageHeader, Widget/PeriodHeader/Delta/Segmented fixed-height, list shell with saved-view tabs + descriptions + faceted filters + bulk bar, sheet↔full-page parity, four designed states, keyboard layer); §5 now specifies each family's **widget composition**; new §10 **Rating-9 rubric** applied per family with scores in PROGRESS/HANDOFF.
+- The "every number is explained" rule (comparative + delta + denominator + movement strip) and "the record opens beside the list" (sheet parity) are the two highest-leverage changes from the reference source.
+
 ## D7 — Questionnaire self-answered by the agent · **2026-12-25**
 
 On owner instruction ("answer yourself"), all 33 questions were answered in `2-QUESTIONNAIRE.md` under the D6 directive. Defaults kept everywhere except the mechanism answers D6 requires and Q26 (templates location). The HTML form (`2-QUESTIONNAIRE.html`) remains the blank printable version; the `.md` is canonical for answers.

@@ -1,6 +1,7 @@
 # Nestlancer client portal — tech stack
 
 **Status:** locked contract + the research behind it. `PROMPT.md` wins on behaviour; this file wins on stack and pattern questions.
+**Second pass:** the page-by-page anatomy extracted from the references' source code lives in `TEMPLATE-ANALYSIS.md` — that file is the binding design evidence; this section 1 is the summary.
 
 ## 1. The three references we analysed (December 2026)
 
