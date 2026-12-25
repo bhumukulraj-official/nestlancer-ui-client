@@ -1,124 +1,94 @@
-# Nestlancer Client Portal — Design System
+# Nestlancer client portal — colour system (locked)
 
-**Direction:** 01 / Deep Teal Studio · **Applies to:** the client portal (this folder)
-**Status:** Colour + token source for the client dashboard. Mirrors the marketing-site system in
-`nestlancer-ui/design/COLOR-SYSTEM.md` so the portal feels like the same product.
+**Direction:** 03 / Portal Blue — the one brand ramp of the current portal and the sibling lab's winners (F03 §5.2), formalised as shadcn/Tailwind-v4 tokens.
+**Applies to:** the signed-in client portal only. The marketing site keeps Deep Teal Studio (`nestlancer-ui/design/COLOR-SYSTEM.md`) — the two never mix in one app.
 
-> The previous attempt broke from the brand (neutral core + indigo/jade, "enterprise" palette). That is a
-> likely cause of the dissatisfaction. **This system stays on the Nestlancer brand: deep teal `#0B7169` +
-> ink navy `#10283F` + soft-white canvas**, with full verified dark parity. Color means *state only*.
+Rules of engagement:
 
-## 1. Design intent
+- Use these tokens. **Do not invent hues, do not add a second brand ramp, do not fork this file.** A needed change is a `DECISIONS.md` entry first.
+- The palette is light-first; dark mode is a designed pass (tuned tokens below), not an inversion.
+- Status is **icon + colour + text, never colour alone**. All text ≥ 4.5:1, all UI/graphic boundaries ≥ 3:1 (WCAG 2.2 AA).
+- Deep navy `#161950` text on brand `#465fff` fills is **2.9:1 — do not use**; brand-filled buttons use white text (4.6:1) or the deep ramp `--brand-700` fill.
 
-A calm, confident client portal for a creative/development studio's customers. Clarity first: a client
-should always know **what to do next, what it costs, and whether the work is on track**. One primary action
-per screen; quiet surfaces; brand-consistent teal used deliberately; accessible by construction.
+---
 
-### Principles
-1. **Clarity first** — next steps, project status and money are easy to find.
-2. **One primary action** per screen; teal reserved for it.
-3. **Quiet surfaces** — soft-white canvas, white cards, content-first.
-4. **Consistency** — same color/type/spacing/component tokens as the marketing site.
-5. **Accessible by design** — real contrast pairs, never color-alone status, keyboard + reduced-motion.
+## 1. Brand ramp
 
-## 2. Core palette (light)
-
-| Token | Color | Hex | Use |
-|---|---|---|---|
-| `brand-primary` | Deep teal | `#0B7169` | Primary buttons, active nav, key links |
-| `brand-primary-hover` | Dark teal | `#085A54` | Hover/pressed primary |
-| `text-primary` | Ink navy | `#10283F` | Headings, primary copy, dark surfaces |
-| `text-secondary` | Slate | `#425466` | Supporting copy, metadata |
-| `surface-page` | Soft white | `#F7F9FB` | Page canvas |
-| `surface-card` | White | `#FFFFFF` | Cards, forms, dialogs, header |
-| `border-decorative` | Mist | `#D8E3EA` | Decorative separators |
-| `border-control` | Deep teal | `#0B7169` | Visible control boundaries (verify in context) |
-| `focus-ring` | Deep teal | `#0B7169` | Keyboard focus on light surfaces |
-
-## 3. Semantic (status) colors — **state only, always with a label + icon**
-
-| Meaning | Foreground | Background | Example label |
-|---|---|---|---|
-| Success / Paid / Approved | `#13734F` | `#E6F5EE` | ✓ Paid · Approved |
-| Warning / Due soon / Action required | `#875400` | `#FFF4D6` | ! Due in 3 days · Action needed |
-| Error / Overdue / Failed | `#B42318` | `#FEF3F2` | ! Overdue · Failed |
-| Neutral / Pending / Draft | `#425466` | `#F7F9FB` | Pending · Draft |
-| Info / Awaiting verification | `#0B5C8A` | `#E7F1F8` | ⏳ Awaiting studio verification |
-
-Never rely on hue alone — pair every status with an icon and a short text label.
-
-## 4. Financial-figure tokens (money is the thing clients fear most — show it with care)
-
-| Token | Value | Use |
+| Token | Hex | Use |
 |---|---|---|
-| `figure-font` | tabular-nums variant of the sans stack | All amounts, counts, dates-in-tables |
-| `figure-currency` | `text-secondary`, 0.8em | The `₹` / `$` symbol, lighter than the value |
-| `figure-precision` | 2 decimal places, en-IN grouping | `₹1,48,000.00` |
-| `figure-align` | right-aligned in tables | Numeric columns |
+| `--brand-50` | `#ecf3ff` | Washes, selected-row tint, hero card background |
+| `--brand-100` | `#d9e6ff` | Hover on washes, progress track |
+| `--brand-500` | `#465fff` | `--primary`, active nav, links, `--ring`, chart-1 |
+| `--brand-600` | `#3641f5` | `--primary` hover/pressed |
+| `--brand-700` | `#2a31d8` | Deep fills, emphasis text on light washes |
+| `--brand-950` | `#161950` | Display accents on light backgrounds (never on brand fills) |
 
-## 5. Typography
+## 2. shadcn semantic tokens (light)
 
-Clean grotesque. 14px base for dashboard surfaces (research standard for scannable data), 16px for
-marketing-style hero/empty states.
+```css
+:root{
+  --background:#f6f8fb;  --foreground:#0f1c2e;
+  --card:#ffffff;        --card-foreground:#0f1c2e;
+  --popover:#ffffff;     --popover-foreground:#0f1c2e;
+  --primary:#465fff;     --primary-foreground:#ffffff;
+  --secondary:#eef2f7;   --secondary-foreground:#0f1c2e;
+  --muted:#f1f5f9;       --muted-foreground:#45556b;
+  --accent:#ecf3ff;      --accent-foreground:#2a31d8;
+  --destructive:#b42318; --destructive-foreground:#ffffff;
+  --border:#dbe3ec;      --input:#c9d5e2;  --ring:#465fff;
+  --radius:10px;
+  --sidebar:#ffffff; --sidebar-foreground:#0f1c2e; --sidebar-border:#dbe3ec;
+  --sidebar-accent:#ecf3ff; --sidebar-accent-foreground:#2a31d8;
+  --chart-1:#465fff; --chart-2:#0c5d8a; --chart-3:#166534; --chart-4:#8a5a00; --chart-5:#5b21b6;
+}
+```
 
-| Role | Size | Weight | Line height | Use |
-|---|---:|---:|---:|---|
-| Display (empty-state hero) | `clamp(2rem, 4vw, 3rem)` | 700 | 1.1 | First-run / onboarding |
-| H1 | `clamp(1.5rem, 3vw, 2rem)` | 700 | 1.15 | Page heading |
-| H2 | `clamp(1.25rem, 2vw, 1.5rem)` | 700 | 1.2 | Sections |
-| H3 | `1.125rem` | 650 | 1.3 | Cards |
-| Body | `0.875–1rem` | 400 | 1.5 | Content |
-| Meta / label | `0.75–0.8125rem` | 500–600 | 1.4 | Metadata, badges, button labels |
+## 3. Dark tokens (`.dark`)
 
-Tabular numerals everywhere figures appear. Sentence case for buttons/headings.
+```css
+.dark{
+  --background:#0b1220;  --foreground:#e8eef4;
+  --card:#111b2e;        --card-foreground:#e8eef4;
+  --popover:#111b2e;     --popover-foreground:#e8eef4;
+  --primary:#5b7bff;     --primary-foreground:#0b1220;
+  --secondary:#16233a;   --secondary-foreground:#e8eef4;
+  --muted:#16233a;       --muted-foreground:#9fb0c3;
+  --accent:#1c2c47;      --accent-foreground:#a5b4ff;
+  --destructive:#f87171; --destructive-foreground:#111b2e;
+  --border:#24344f;      --input:#2e4262;  --ring:#5b7bff;
+  --sidebar:#0d1524; --sidebar-foreground:#e8eef4; --sidebar-border:#1c2c47;
+  --sidebar-accent:#1c2c47; --sidebar-accent-foreground:#a5b4ff;
+  --chart-1:#5b7bff; --chart-2:#38bdf8; --chart-3:#4ade80; --chart-4:#fbbf24; --chart-5:#c084fc;
+}
+```
 
-## 6. Density (user setting, not a philosophy)
+Dark status backgrounds are 12–16% tints of the hue over `--card` (one formula, all screens).
 
-| Token set | Comfortable (default) | Compact (toggle) |
-|---|---|---|
-| Row height | `52px` | `38px` |
-| Card padding | `20–24px` | `14–16px` |
-| Section gap | `24px` | `16px` |
-| Nav item | `38px` | `32px` |
+## 4. Status tokens (AA-safe — fix C4)
 
-Provide a **density toggle** in the user menu; persist it. Default = comfortable (occasional-use clients).
+| Meaning | Light bg | Light text | Border | Dark text |
+|---|---|---|---|---|
+| Success (paid, approved, completed) | `#e5f6ec` | `#166534` | `#86c9a3` | `#4ade80` |
+| Warning (pending, due soon, revision) | `#fdf3e0` | `#8a5a00` | `#e8c477` | `#fbbf24` |
+| Error (failed, overdue, rejected, quarantined) | `#fdecec` | `#b42318` | `#f0a8a0` | `#f87171` |
+| Info (in progress, processing, viewed) | `#e6f4fd` | `#0c5d8a` | `#8fcbe8` | `#38bdf8` |
+| Neutral (draft, archived, cancelled) | `#eef2f7` | `#45556b` | `#dbe3ec` | `#9fb0c3` |
+| Purple (signature/e-sign moments) | `#f1e8fd` | `#5b21b6` | `#c4a8ef` | `#c084fc` |
 
-## 7. Layout & spacing
+Every enum in `1-BACKEND-ANALYSIS.md` §2 maps to exactly one of these in the `StatusBadge` map — one source of truth, no per-screen recolouring.
 
-- Sidebar **240–280px**, collapsible to **64px** icon rail. Group nav: Overview · Requests · Quotes ·
-  Projects · Billing · Messages; Account (profile/settings/notifications/files) in the user menu.
-- Top bar 56–64px: breadcrumb/title, global search (⌘K), notification bell + unread count, user menu, theme toggle.
-- Content: 12-col grid, 24px outer padding, 16px card gap. Max comfortable measure ~72rem.
-- Radii: controls/badges 6px, buttons/inputs/cards 8–12px, feature panels 16px.
-- Shadows sparingly; prefer borders + spacing.
+## 5. Type, shape, motion
 
-## 8. Dark mode (full parity, verified)
+- **Font:** Outfit (UI + display; `latin` + `latin-ext` so `₹` loads in-font). **Mono:** IBM Plex Mono for IDs (`NL-CTR-2026-0142`), references, timestamps, money meta.
+- **Scale:** display H1 32–40px (the C18 fix — the portal must not read like an internal tool) · H2 20–24 · card title 16–18 · body 14–16 · meta 12 · micro 11 (floor).
+- **Money:** hero amounts 32–40px `tabular-nums tracking-tight`; table cells tabular; paise shown only when non-zero; refunds prefixed −.
+- **Shape:** `--radius` 10 (controls), 14 (cards/hero), 6 (badges/chips). Shadows: `--shadow-xs 0 1px 2px rgba(15,28,46,.06)`, `--shadow-sm 0 4px 14px rgba(15,28,46,.08)`; dark `.4/.45` equivalents.
+- **Layout:** sidebar 232px (C17), header 64px, content max-width 1400px, gutter 24/16.
+- **Motion:** `--duration-fast 150ms`, `--normal 280ms`, `--slow 500ms`; animate transform/opacity only; honour `prefers-reduced-motion`.
 
-| Token | Light | Dark |
-|---|---|---|
-| `surface-page` | `#F7F9FB` | `#0F1A1C` |
-| `surface-card` | `#FFFFFF` | `#16242-ish #16241F` → `#16241F` |
-| `text-primary` | `#10283F` | `#E6EEEB` |
-| `text-secondary` | `#425466` | `#9DAFAB` |
-| `brand-primary` | `#0B7169` | `#39B39A` (lighter teal for AA on dark) |
-| `border-decorative` | `#D8E3EA` | `#243833` |
+## 6. Hard bans
 
-Verify **every** text/control/focus pair at AA in both themes on a 40-row table, not just a hero.
-
-## 9. Accessibility (WCAG 2.2 AA + AAA body + keyboard + landmarks + reduced-motion)
-
-Pre-computed pairs (light): `#10283F` on `#F7F9FB` 14.2:1 · `#425466` on `#F7F9FB` 7.4:1 ·
-`#FFFFFF` on `#0B7169` 5.9:1 · `#13734F` on `#E6F5EE` 5.2:1 · `#875400` on `#FFF4D6` 5.8:1 ·
-`#B42318` on `#FEF3F2` 6.1:1. Dark pairs must be re-measured (dim grey on charcoal usually fails).
-
-- Test real text, links, icons, control boundaries, focus indicators against their actual backgrounds.
-- Check hover/active/focus/disabled states in context.
-- Keyboard nav, focus order, screen-reader names; zoom/reflow; reduced-motion.
-- Charts/status never color-alone.
-
-## 10. Handoff
-
-1. Apply tokens to the dashboard home + one hero screen per area (Requests, Quotes, Projects, Billing, Messages).
-2. Confirm real copy, mobile behavior, brand identity with stakeholders.
-3. `design/audit.mjs` runs axe-core + pixel contrast on the built HTML.
-4. Roll out tokens/components incrementally; validate production screens, don't assume palette = compliance.
+- Second brand hue, violet/neon decoration, gradient soup, glassmorphism over dense text.
+- Raw card classes (`bg-white`, `border-gray-200/80`) — C6: cards use tokens only.
+- Colour-only status; emoji as icons; icon fonts; Tailwind/Bootstrap CDN; external requests.
+- 24px-internal-tool H1s; text below 11px; brand-on-brand text below 4.5:1.

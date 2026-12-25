@@ -1,46 +1,44 @@
 # What only you can fill in
 
-The portal is built from true facts only. Anything left blank here stays off the pages, so nothing false
-goes live. These facts are used by `design/PROMPT.md` to populate real-looking (but honest) sample content
-and the studio identity across the client portal.
+The portal is built from true facts only. Anything left blank here stays off the pages, so nothing false reaches clients. Answer in `2-QUESTIONNAIRE.md` §32 or edit this file directly.
 
-## About the studio (shown in the client's account/menu, footer, emails)
-- Studio legal name:
-- City:
-- Contact email (support):
-- WhatsApp or phone to publish:
-- Year you started:
-- Social profile links:
-- Support hours / typical reply time (e.g. "we reply within 1 business day"):
+## The studio, as clients see it
 
-## Real projects (for sample data only — must be anonymised)
-Fill up to three. Change names/details so the client cannot be recognised. Put any screenshots in
-`design/projects/1/`, `2/`, `3/`.
+- Display name in the portal header and emails (default: **Nestlancer**):
+- Support email shown on error cards and billing help (default: leave off):
+- Support hours line, if you want one ("We reply Mon–Sat, 10am–7pm IST"):
+- Logo files for the sidebar (drop in `design/refs/brand/`; the screenshots' bird-mark may be reused):
+- Favicon / app icon:
 
-### Project 1
-- One-line what it was (e.g. "marketing website for a coaching brand"):
-- Service: website / web app / online shop / UI/UX / branding / marketing-SEO
-- What the client needed:
-- Timeline: stages, what was delivered, approval date:
-- Total duration:
-- One provable result (if any):
-- Client consented to show it? yes / no
+## Money screens
 
-### Project 2 / 3
-(same questions)
+- Bank transfer instruction text shown at checkout (account name/number/IFSC — **sample placeholder only** unless you want the real text here):
+- UPI ID shown at checkout (sample placeholder unless real):
+- GST number printed on invoices (leave blank to omit the field):
+- Invoice issuer block (name, address lines) as it should print on the PDF:
+- Late-fee wording — the backend charges 5% on day 7; confirm the client-facing sentence:
+  *(suggested)* "A 5% late fee applies 7 days after the due date."
 
-## Payment facts (drive the Billing area copy + sample figures)
-- Razorpay is the live gateway: yes / no
-- Bank/UPI transfer supported: yes / no
-- Default deposit % (if fixed):
-- Late-fee policy as you state it to clients (e.g. "5% after 7 days"):
-- Refund policy summary:
+## Sign-in & account (only if the questionnaire added F01/F02)
 
-## Things the portal must NOT claim
-- No "escrow" wording (the product has none).
-- No SLA %, uptime %, or compliance certifications the studio does not hold.
-- No "dispute" button for clients — only "Report a problem" → message.
+- Registration bot-check provider (backend uses Turnstile):
+- 2FA helper text preferences:
+- Support contact for account deletion / data export:
 
-## Free text
-- Voice/tone you want in the UI (e.g. "calm, plain, no exclamation marks"):
-- Anything you'd like the dashboard home to foreground:
+## Sample data (fixtures)
+
+The seed dataset is pinned to **Mon 5 Oct 2026** and uses the screenshot cast — Ananya Iyer, Priya Nair, Karthik Menon (clients) with Riya Kapoor and Vikram Shetty (studio). Override any of it here:
+
+- Alternative client names/companies:
+- Project names you would rather show:
+- Amounts to reuse from real (anonymised) projects, or leave the fixture amounts:
+
+## Words you never want to see
+
+Default bans live in `PROMPT.md` §2 ("escrow", "freelancers", "marketplace", invented proof). Add yours:
+
+-
+
+## Portals you admire (for tone, not copying)
+
+-

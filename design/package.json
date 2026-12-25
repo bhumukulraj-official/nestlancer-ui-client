@@ -1,10 +1,9 @@
 {
-  "name": "nestlancer-ui-client",
+  "name": "nestlancer-ui-client-design-kit",
   "private": true,
   "type": "module",
   "scripts": {
-    "setup": "npm install && npx playwright install chromium",
-    "audit": "node design/audit.mjs"
+    "setup": "npm install && npx playwright install chromium"
   },
   "devDependencies": {
     "axe-core": "^4.10.0",

@@ -1,0 +1,577 @@
+{
+  "meta": {
+    "name": "Nestlancer client-portal seed dataset",
+    "pinnedNow": "2026-10-05T10:00:00+05:30",
+    "timezone": "Asia/Kolkata",
+    "locale": "en-IN",
+    "currency": "INR",
+    "moneyUnit": "minor (paise). ₹1,48,000 = 14800000",
+    "contentLock": "Cast and amounts mirror the 45 baseline screenshots (ui-designing-client-dashboard/Nestlancer-clients-screenshots). Do not rename or reprice.",
+    "reconciliation": [
+      "q-0105 total 3360000 = deposit 1440000 + final 1920000",
+      "q-0098 total 5220000 = deposit 1044000 + mid 2088000 + final 2088000",
+      "q-0111 total 12000000 = deposit 3600000 + mid 4800000 + final 3600000",
+      "q-0115 total 9650000 = line items 6400000+1250000+1400000+600000 = schedule 2895000+3860000+2895000"
+    ]
+  },
+
+  "users": {
+    "clients": [
+      {
+        "id": "u-ananya",
+        "firstName": "Ananya",
+        "lastName": "Iyer",
+        "email": "ananya.iyer@client.example",
+        "initials": "AI",
+        "company": "Iyer Retail Technologies",
+        "phone": "+91 98450 00001",
+        "createdAt": "2026-06-14T11:20:00+05:30",
+        "emailVerified": true,
+        "twoFactorEnabled": false,
+        "profileVisibility": "private"
+      },
+      {
+        "id": "u-priya",
+        "firstName": "Priya",
+        "lastName": "Nair",
+        "email": "priya.nair@client.example",
+        "initials": "PN",
+        "company": "Nair Learning Systems",
+        "phone": "+91 98450 00002",
+        "createdAt": "2026-07-02T09:05:00+05:30",
+        "emailVerified": true,
+        "twoFactorEnabled": true,
+        "profileVisibility": "private"
+      },
+      {
+        "id": "u-karthik",
+        "firstName": "Karthik",
+        "lastName": "Menon",
+        "email": "karthik.menon@client.example",
+        "initials": "KM",
+        "company": "Menon PayTech",
+        "phone": "+91 98450 00003",
+        "createdAt": "2026-05-21T15:40:00+05:30",
+        "emailVerified": true,
+        "twoFactorEnabled": false,
+        "profileVisibility": "private"
+      }
+    ],
+    "studio": [
+      { "id": "u-riya",   "firstName": "Riya",   "lastName": "Kapoor", "initials": "RK", "role": "STUDIO", "title": "Delivery lead" },
+      { "id": "u-vikram", "firstName": "Vikram", "lastName": "Shetty", "initials": "VS", "role": "STUDIO", "title": "Founder" }
+    ]
+  },
+
+  "requests": [
+    {
+      "id": "r-0201",
+      "clientId": "u-priya",
+      "title": "Corporate LMS for 200 Employees",
+      "category": "Custom",
+      "status": "CONVERTED_TO_PROJECT",
+      "budgetMinMinor": 4000000,
+      "budgetMaxMinor": 7000000,
+      "startDate": "2026-09-15",
+      "deadline": "2026-11-30",
+      "flexible": true,
+      "description": "Internal learning platform for 200 staff across Kochi, Bangalore and Chennai — video modules, quizzes, completion tracking, PDF certificates, SAML SSO via our Okta tenant. Malayalam subtitles on compliance courses.",
+      "requirements": ["SCORM import", "Okta SAML SSO", "Malayalam subtitles", "Certificate PDFs"],
+      "attachmentIds": [],
+      "submittedAt": "2026-10-01T10:12:00+05:30",
+      "statusHistory": [
+        { "status": "SUBMITTED", "at": "2026-10-01T10:12:00+05:30" },
+        { "status": "UNDER_REVIEW", "at": "2026-10-02T09:30:00+05:30" },
+        { "status": "QUOTED", "at": "2026-10-03T14:05:00+05:30" },
+        { "status": "ACCEPTED", "at": "2026-10-04T11:00:00+05:30" },
+        { "status": "CONVERTED_TO_PROJECT", "at": "2026-10-04T11:02:00+05:30" }
+      ],
+      "quoteId": "q-0098",
+      "projectId": "prj-0137"
+    },
+    {
+      "id": "r-0202",
+      "clientId": "u-priya",
+      "title": "Blockchain-Based Skill Credential Platform",
+      "category": "Custom",
+      "status": "REJECTED",
+      "budgetMinMinor": 1500000,
+      "budgetMaxMinor": 2500000,
+      "startDate": "2026-11-01",
+      "deadline": "2027-01-15",
+      "flexible": false,
+      "description": "Issue verifiable skill credentials on-chain for our training partners.",
+      "requirements": ["Wallet-less verification", "Issuer dashboard"],
+      "attachmentIds": [],
+      "submittedAt": "2026-10-01T16:48:00+05:30",
+      "statusHistory": [
+        { "status": "SUBMITTED", "at": "2026-10-01T16:48:00+05:30" },
+        { "status": "UNDER_REVIEW", "at": "2026-10-02T10:10:00+05:30" },
+        { "status": "REJECTED", "at": "2026-10-04T17:20:00+05:30", "reason": "Out of studio scope this quarter; we can refer a partner." }
+      ]
+    },
+    {
+      "id": "r-0203",
+      "clientId": "u-priya",
+      "title": "Malayalam–English Bilingual CMS",
+      "category": "Web Development",
+      "status": "SUBMITTED",
+      "budgetMinMinor": 8000000,
+      "budgetMaxMinor": 11000000,
+      "startDate": "2026-10-20",
+      "deadline": "2027-01-31",
+      "flexible": true,
+      "description": "Bilingual content site with side-by-side Malayalam/English editing, review workflows, and per-language publishing.",
+      "requirements": ["Side-by-side editor", "Review workflow", "Per-language publish"],
+      "attachmentIds": [],
+      "submittedAt": "2026-10-05T09:15:00+05:30",
+      "statusHistory": [
+        { "status": "SUBMITTED", "at": "2026-10-05T09:15:00+05:30" }
+      ],
+      "quoteId": "q-0115"
+    },
+    {
+      "id": "r-0188",
+      "clientId": "u-ananya",
+      "title": "Checkout UI polish for storefront",
+      "category": "UI/UX Design",
+      "status": "UNDER_REVIEW",
+      "budgetMinMinor": 900000,
+      "budgetMaxMinor": 1500000,
+      "startDate": "2026-10-26",
+      "deadline": "2026-11-20",
+      "flexible": true,
+      "description": "Tighten the storefront checkout: fewer steps, clearer errors, UPI-first payment order.",
+      "requirements": ["UPI-first order", "Error copy pass"],
+      "attachmentIds": [],
+      "submittedAt": "2026-10-04T12:30:00+05:30",
+      "statusHistory": [
+        { "status": "SUBMITTED", "at": "2026-10-04T12:30:00+05:30" },
+        { "status": "UNDER_REVIEW", "at": "2026-10-05T09:00:00+05:30" }
+      ]
+    }
+  ],
+
+  "quotes": [
+    {
+      "id": "q-0098",
+      "requestId": "r-0201",
+      "clientId": "u-priya",
+      "number": "NL-QTE-2026-0098",
+      "status": "ACCEPTED",
+      "totalMinor": 5220000,
+      "lineItems": [
+        { "label": "LMS platform build", "amountMinor": 2600000 },
+        { "label": "Okta SAML & HR dashboard", "amountMinor": 1200000 },
+        { "label": "Compliance & Malayalam subtitles", "amountMinor": 900000 },
+        { "label": "Launch, training & handover", "amountMinor": 520000 }
+      ],
+      "paymentSchedule": [
+        { "label": "Deposit", "percent": 20, "amountMinor": 1044000 },
+        { "label": "Mid-project", "percent": 40, "amountMinor": 2088000 },
+        { "label": "Final", "percent": 40, "amountMinor": 2088000 }
+      ],
+      "validUntil": "2026-10-18",
+      "sentAt": "2026-10-03T14:05:00+05:30",
+      "acceptedAt": "2026-10-04T11:00:00+05:30",
+      "signedName": "Priya Nair",
+      "contractNumber": "NL-CTR-2026-0137",
+      "projectId": "prj-0137"
+    },
+    {
+      "id": "q-0105",
+      "requestId": "r-0189",
+      "clientId": "u-ananya",
+      "number": "NL-QTE-2026-0105",
+      "status": "ACCEPTED",
+      "totalMinor": 3360000,
+      "lineItems": [
+        { "label": "Settlement reconciliation engine", "amountMinor": 1900000 },
+        { "label": "Webhook retry & idempotency layer", "amountMinor": 1460000 }
+      ],
+      "paymentSchedule": [
+        { "label": "Deposit", "percent": 43, "amountMinor": 1440000 },
+        { "label": "Final", "percent": 57, "amountMinor": 1920000 }
+      ],
+      "validUntil": "2026-10-16",
+      "sentAt": "2026-09-28T12:00:00+05:30",
+      "acceptedAt": "2026-09-29T10:30:00+05:30",
+      "signedName": "Ananya Iyer",
+      "contractNumber": "NL-CTR-2026-0140",
+      "projectId": "prj-0140"
+    },
+    {
+      "id": "q-0111",
+      "requestId": "r-0195",
+      "clientId": "u-karthik",
+      "number": "NL-QTE-2026-0111",
+      "status": "ACCEPTED",
+      "totalMinor": 12000000,
+      "lineItems": [
+        { "label": "Discovery & architecture", "amountMinor": 2200000 },
+        { "label": "Integration layer build", "amountMinor": 5600000 },
+        { "label": "Testing, docs & handover", "amountMinor": 4200000 }
+      ],
+      "paymentSchedule": [
+        { "label": "Deposit", "percent": 30, "amountMinor": 3600000 },
+        { "label": "Mid-project", "percent": 40, "amountMinor": 4800000 },
+        { "label": "Final", "percent": 30, "amountMinor": 3600000 }
+      ],
+      "validUntil": "2026-10-20",
+      "sentAt": "2026-09-24T11:30:00+05:30",
+      "acceptedAt": "2026-09-26T16:10:00+05:30",
+      "signedName": "Karthik Menon",
+      "contractNumber": "NL-CTR-2026-0142",
+      "projectId": "prj-0142"
+    },
+    {
+      "id": "q-0115",
+      "requestId": "r-0203",
+      "clientId": "u-priya",
+      "number": "NL-QTE-2026-0115",
+      "status": "SENT",
+      "totalMinor": 9650000,
+      "lineItems": [
+        { "label": "Bilingual CMS build", "amountMinor": 6400000 },
+        { "label": "Malayalam content modelling", "amountMinor": 1250000 },
+        { "label": "Review workflow & publish pipelines", "amountMinor": 1400000 },
+        { "label": "Editor training & handover", "amountMinor": 600000 }
+      ],
+      "paymentSchedule": [
+        { "label": "Deposit", "percent": 30, "amountMinor": 2895000 },
+        { "label": "Mid-project", "percent": 40, "amountMinor": 3860000 },
+        { "label": "Final", "percent": 30, "amountMinor": 2895000 }
+      ],
+      "terms": "Two rounds of revisions per milestone are included. The next payment opens only after you approve the previous milestone, and is due 3 days later. Work starts when the deposit is paid.",
+      "validUntil": "2026-10-12T23:59:00+05:30",
+      "sentAt": "2026-10-05T09:40:00+05:30",
+      "viewedAt": null
+    },
+    {
+      "id": "q-0109",
+      "requestId": "r-0187",
+      "clientId": "u-ananya",
+      "number": "NL-QTE-2026-0109",
+      "status": "DECLINED",
+      "totalMinor": 2100000,
+      "lineItems": [
+        { "label": "Analytics revamp", "amountMinor": 2100000 }
+      ],
+      "paymentSchedule": [
+        { "label": "Deposit", "percent": 40, "amountMinor": 840000 },
+        { "label": "Final", "percent": 60, "amountMinor": 1260000 }
+      ],
+      "validUntil": "2026-10-08",
+      "sentAt": "2026-09-26T15:00:00+05:30",
+      "declinedAt": "2026-09-27T10:05:00+05:30",
+      "declineReason": "budget",
+      "declineFeedback": "Deferred to next quarter.",
+      "requestRevised": false
+    }
+  ],
+
+  "projects": [
+    {
+      "id": "prj-0140",
+      "clientId": "u-ananya",
+      "requestId": "r-0189",
+      "quoteId": "q-0105",
+      "title": "Razorpay Settlement Reconciliation Engine",
+      "status": "REVISION_REQUESTED",
+      "startedAt": "2026-09-30",
+      "progressPercent": 55,
+      "verdict": "Settlement engine is approved. The webhook retry layer needs one revision before your ₹19,200 final payment unlocks.",
+      "threadId": "t-0301",
+      "milestones": [
+        {
+          "id": "ms-140-1",
+          "title": "Settlement reconciliation engine",
+          "status": "APPROVED",
+          "approvedAt": "2026-10-02T14:00:00+05:30",
+          "deliverableIds": ["fl-140-1", "fl-140-2"]
+        },
+        {
+          "id": "ms-140-2",
+          "title": "Webhook retry & idempotency layer",
+          "status": "REVIEW",
+          "deliveredAt": "2026-10-05T09:30:00+05:30",
+          "autoApproveAt": "2026-10-12T09:30:00+05:30",
+          "revision": { "requestedAt": "2026-10-05T11:00:00+05:30", "note": "Retry rules must match the duplicate-capture case list we shared in the thread.", "round": 1, "included": true }
+        }
+      ],
+      "progressUpdates": [
+        { "id": "pu-140-3", "at": "2026-10-05T09:30:00+05:30", "kind": "DAILY_UPDATE", "milestone": "Webhook retry & idempotency layer", "title": "Daily update — retry queue simulator", "body": "Retry queue simulator passes the duplicate-capture case list; idempotency keys now survive gateway restarts." },
+        { "id": "pu-140-2", "at": "2026-10-02T14:00:00+05:30", "kind": "MILESTONE_APPROVED", "milestone": "Settlement reconciliation engine", "title": "Milestone Approved", "body": "Reconciled after deliverable approval." },
+        { "id": "pu-140-1", "at": "2026-10-01T18:20:00+05:30", "kind": "DAILY_UPDATE", "milestone": "Settlement reconciliation engine", "title": "Daily update — settlement batch runner", "body": "Settlement batch runner handles partial captures; ledger deltas written per run." }
+      ]
+    },
+    {
+      "id": "prj-0137",
+      "clientId": "u-priya",
+      "requestId": "r-0201",
+      "quoteId": "q-0098",
+      "title": "Corporate LMS for 200 Employees",
+      "status": "IN_PROGRESS",
+      "startedAt": "2026-10-05",
+      "progressPercent": 40,
+      "verdict": "Corporate LMS is 40% done and needs your ₹20,880 mid-project payment.",
+      "threadId": "t-0303",
+      "milestones": [
+        { "id": "ms-137-1", "title": "LMS platform setup", "status": "APPROVED", "approvedAt": "2026-10-03T16:00:00+05:30", "deliverableIds": ["fl-137-1", "fl-137-2"] },
+        { "id": "ms-137-2", "title": "Okta SAML & HR dashboard", "status": "APPROVED", "approvedAt": "2026-10-05T10:05:00+05:30", "deliverableIds": ["fl-137-3"] },
+        { "id": "ms-137-3", "title": "Course builder & video pipeline", "status": "IN_PROGRESS", "deliverableIds": [] },
+        { "id": "ms-137-4", "title": "Compliance & Malayalam subtitles", "status": "PENDING", "deliverableIds": [] },
+        { "id": "ms-137-5", "title": "Launch, training & handover", "status": "PENDING", "deliverableIds": [] }
+      ],
+      "progressUpdates": [
+        { "id": "pu-137-3", "at": "2026-10-05T10:05:00+05:30", "kind": "MILESTONE_APPROVED", "milestone": "Okta SAML & HR dashboard", "title": "Milestone Approved", "body": "Reconciled after deliverable approval." },
+        { "id": "pu-137-2", "at": "2026-10-05T09:12:00+05:30", "kind": "DAILY_UPDATE", "milestone": "Course builder & video pipeline", "title": "Daily update — course builder and video pipeline", "body": "Course builder with SCORM import scaffolded. Video upload pipeline supports Malayalam subtitle tracks on compliance modules." },
+        { "id": "pu-137-1", "at": "2026-10-03T16:00:00+05:30", "kind": "MILESTONE_APPROVED", "milestone": "LMS platform setup", "title": "Milestone Approved", "body": "Reconciled after deliverable approval." }
+      ]
+    },
+    {
+      "id": "prj-0142",
+      "clientId": "u-karthik",
+      "requestId": "r-0195",
+      "quoteId": "q-0111",
+      "title": "UPI Switch Integration Layer",
+      "status": "IN_PROGRESS",
+      "startedAt": "2026-09-28",
+      "progressPercent": 66,
+      "verdict": "Integration layer is approved. Your ₹48,000 mid-project payment is open and due 8 Oct.",
+      "threadId": "t-0304",
+      "milestones": [
+        { "id": "ms-142-1", "title": "Discovery & architecture", "status": "APPROVED", "approvedAt": "2026-09-30T17:00:00+05:30", "deliverableIds": ["fl-142-1", "fl-142-2"] },
+        { "id": "ms-142-2", "title": "Integration layer build", "status": "APPROVED", "approvedAt": "2026-10-05T09:00:00+05:30", "deliverableIds": ["fl-142-3", "fl-142-4"] },
+        { "id": "ms-142-3", "title": "Testing, docs & handover", "status": "IN_PROGRESS", "deliverableIds": ["fl-142-5"] }
+      ],
+      "progressUpdates": [
+        { "id": "pu-142-3", "at": "2026-10-05T09:00:00+05:30", "kind": "MILESTONE_APPROVED", "milestone": "Integration layer build", "title": "Milestone Approved", "body": "Reconciled after deliverable approval." },
+        { "id": "pu-142-2", "at": "2026-10-04T19:40:00+05:30", "kind": "DAILY_UPDATE", "milestone": "Testing, docs & handover", "title": "Daily update — UAT pack", "body": "UAT pack drafted with switch matrices for the four pilot banks." },
+        { "id": "pu-142-1", "at": "2026-10-02T12:00:00+05:30", "kind": "DAILY_UPDATE", "milestone": "Integration layer build", "title": "Daily update — retry semantics", "body": "UPI adapter retry semantics aligned with the settlement service." }
+      ]
+    }
+  ],
+
+  "payments": {
+    "byProjectMilestoneFlags": {
+      "prj-0140": [
+        { "paymentId": "pay-140-1", "isDeposit": true,  "isLocked": false, "lockReason": null, "canPay": false, "canReviewDelivery": false, "canRequestPrePaymentRevision": false, "isPaidAndLocked": true },
+        { "paymentId": "pay-140-2", "isDeposit": false, "isLocked": true,  "lockReason": "Approve the Webhook retry & idempotency layer delivery to unlock your ₹19,200 final payment.", "canPay": false, "canReviewDelivery": true, "canRequestPrePaymentRevision": true, "isPaidAndLocked": false }
+      ],
+      "prj-0137": [
+        { "paymentId": "pay-137-1", "isDeposit": true,  "isLocked": false, "lockReason": null, "canPay": false, "canReviewDelivery": false, "canRequestPrePaymentRevision": false, "isPaidAndLocked": true },
+        { "paymentId": "pay-137-2", "isDeposit": false, "isLocked": false, "lockReason": null, "canPay": true,  "canReviewDelivery": false, "canRequestPrePaymentRevision": false, "isPaidAndLocked": false },
+        { "paymentId": "pay-137-3", "isDeposit": false, "isLocked": true,  "lockReason": "Opens after you approve milestone 3 (Course builder & video pipeline).", "canPay": false, "canReviewDelivery": false, "canRequestPrePaymentRevision": false, "isPaidAndLocked": false }
+      ],
+      "prj-0142": [
+        { "paymentId": "pay-142-1", "isDeposit": true,  "isLocked": false, "lockReason": null, "canPay": false, "canReviewDelivery": false, "canRequestPrePaymentRevision": false, "isPaidAndLocked": true },
+        { "paymentId": "pay-142-2", "isDeposit": false, "isLocked": false, "lockReason": null, "canPay": true,  "canReviewDelivery": false, "canRequestPrePaymentRevision": false, "isPaidAndLocked": false },
+        { "paymentId": "pay-142-3", "isDeposit": false, "isLocked": true,  "lockReason": "Opens after you approve milestone 3 (Testing, docs & handover).", "canPay": false, "canReviewDelivery": false, "canRequestPrePaymentRevision": false, "isPaidAndLocked": false }
+      ]
+    },
+    "records": [
+      {
+        "id": "pay-140-1", "projectId": "prj-0140", "clientId": "u-ananya", "label": "Deposit",
+        "amountMinor": 1440000, "lateFeeMinor": 0, "status": "COMPLETED", "method": "razorpay",
+        "createdAt": "2026-09-30T10:00:00+05:30", "dueAt": null, "paidAt": "2026-10-02T12:10:00+05:30",
+        "invoiceId": "inv-0140-1", "milestoneId": "ms-140-1"
+      },
+      {
+        "id": "pay-140-2", "projectId": "prj-0140", "clientId": "u-ananya", "label": "Final payment",
+        "amountMinor": 1920000, "lateFeeMinor": 0, "status": "CREATED", "method": null,
+        "createdAt": "2026-10-05T09:30:00+05:30", "dueAt": null, "paidAt": null,
+        "invoiceId": null, "milestoneId": "ms-140-2", "notDueReason": "Approval pending on milestone 2"
+      },
+      {
+        "id": "pay-137-1", "projectId": "prj-0137", "clientId": "u-priya", "label": "Deposit",
+        "amountMinor": 1044000, "lateFeeMinor": 0, "status": "COMPLETED", "method": "razorpay",
+        "createdAt": "2026-10-04T11:05:00+05:30", "dueAt": null, "paidAt": "2026-10-04T13:30:00+05:30",
+        "invoiceId": "inv-0137-1", "milestoneId": "ms-137-1"
+      },
+      {
+        "id": "pay-137-2", "projectId": "prj-0137", "clientId": "u-priya", "label": "Mid-project payment",
+        "amountMinor": 2088000, "lateFeeMinor": 0, "status": "PENDING", "method": null,
+        "createdAt": "2026-10-05T10:06:00+05:30", "dueAt": "2026-10-08T23:59:00+05:30", "paidAt": null,
+        "invoiceId": "inv-0137-2", "milestoneId": "ms-137-2"
+      },
+      {
+        "id": "pay-137-3", "projectId": "prj-0137", "clientId": "u-priya", "label": "Final payment",
+        "amountMinor": 2088000, "lateFeeMinor": 0, "status": "CREATED", "method": null,
+        "createdAt": null, "dueAt": null, "paidAt": null, "invoiceId": null, "milestoneId": "ms-137-3",
+        "notDueReason": "Opens after you approve milestone 3"
+      },
+      {
+        "id": "pay-142-1", "projectId": "prj-0142", "clientId": "u-karthik", "label": "Deposit",
+        "amountMinor": 3600000, "lateFeeMinor": 0, "status": "COMPLETED", "method": "razorpay",
+        "createdAt": "2026-09-26T16:15:00+05:30", "dueAt": null, "paidAt": "2026-09-28T10:00:00+05:30",
+        "invoiceId": "inv-0142-1", "milestoneId": "ms-142-1"
+      },
+      {
+        "id": "pay-142-2", "projectId": "prj-0142", "clientId": "u-karthik", "label": "Mid-project payment",
+        "amountMinor": 4800000, "lateFeeMinor": 0, "status": "PENDING", "method": null,
+        "createdAt": "2026-10-05T09:01:00+05:30", "dueAt": "2026-10-08T23:59:00+05:30", "paidAt": null,
+        "invoiceId": "inv-0142-2", "milestoneId": "ms-142-2"
+      },
+      {
+        "id": "pay-142-3", "projectId": "prj-0142", "clientId": "u-karthik", "label": "Final payment",
+        "amountMinor": 3600000, "lateFeeMinor": 0, "status": "CREATED", "method": null,
+        "createdAt": null, "dueAt": null, "paidAt": null, "invoiceId": null, "milestoneId": "ms-142-3",
+        "notDueReason": "Opens after you approve milestone 3"
+      },
+      {
+        "id": "pay-140-3", "projectId": "prj-0140", "clientId": "u-ananya", "label": "Bank transfer verification",
+        "amountMinor": 1440000, "lateFeeMinor": 0, "status": "PENDING_VERIFICATION", "method": "bank_transfer",
+        "createdAt": "2026-09-30T15:00:00+05:30", "dueAt": "2026-10-03T23:59:00+05:30", "paidAt": null,
+        "bankReference": "UTIB0000142", "proofFileIds": ["fl-proof-1"], "invoiceId": null,
+        "note": "Superseded by pay-140-1 (paid online). Kept as the verification-state sample."
+      }
+    ],
+    "statsByClient": {
+      "u-ananya": { "totalPaidMinor": 1440000, "pendingMinor": 1920000, "inDisputeMinor": 0 },
+      "u-priya":  { "totalPaidMinor": 1044000, "pendingMinor": 2088000, "inDisputeMinor": 0 },
+      "u-karthik": { "totalPaidMinor": 3600000, "pendingMinor": 4800000, "inDisputeMinor": 0 }
+    }
+  },
+
+  "invoices": [
+    { "id": "inv-0140-1", "number": "NL-INV-2026-0140-1", "projectId": "prj-0140", "clientId": "u-ananya", "label": "Deposit — Razorpay Settlement Reconciliation Engine", "amountMinor": 1440000, "gstMinor": 259200, "status": "READY", "issuedAt": "2026-10-02T12:11:00+05:30", "downloadable": true },
+    { "id": "inv-0137-1", "number": "NL-INV-2026-0137-1", "projectId": "prj-0137", "clientId": "u-priya", "label": "Deposit — Corporate LMS for 200 Employees", "amountMinor": 1044000, "gstMinor": 187920, "status": "PAID", "issuedAt": "2026-10-04T13:31:00+05:30", "downloadable": true },
+    { "id": "inv-0137-2", "number": "NL-INV-2026-0137-2", "projectId": "prj-0137", "clientId": "u-priya", "label": "Mid-project — Corporate LMS for 200 Employees", "amountMinor": 2088000, "gstMinor": 375840, "status": "DUE", "issuedAt": "2026-10-05T10:06:00+05:30", "dueAt": "2026-10-08T23:59:00+05:30", "downloadable": true },
+    { "id": "inv-0142-1", "number": "NL-INV-2026-0142-1", "projectId": "prj-0142", "clientId": "u-karthik", "label": "Deposit — UPI Switch Integration Layer", "amountMinor": 3600000, "gstMinor": 648000, "status": "PAID", "issuedAt": "2026-09-28T10:01:00+05:30", "downloadable": true },
+    { "id": "inv-0142-2", "number": "NL-INV-2026-0142-2", "projectId": "prj-0142", "clientId": "u-karthik", "label": "Mid-project — UPI Switch Integration Layer", "amountMinor": 4800000, "gstMinor": 864000, "status": "DUE", "issuedAt": "2026-10-05T09:01:00+05:30", "dueAt": "2026-10-08T23:59:00+05:30", "downloadable": true }
+  ],
+
+  "files": [
+    { "id": "fl-140-1", "projectId": "prj-0140", "milestoneId": "ms-140-1", "name": "settlement-reconciliation-spec.pdf", "kind": "document", "sizeBytes": 2516582, "status": "READY", "uploadedAt": "2026-10-01T18:00:00+05:30", "archived": false },
+    { "id": "fl-140-2", "projectId": "prj-0140", "milestoneId": "ms-140-1", "name": "reconciliation-dashboard-mock.png", "kind": "image", "sizeBytes": 1153433, "status": "READY", "uploadedAt": "2026-10-01T18:02:00+05:30", "archived": false },
+    { "id": "fl-137-1", "projectId": "prj-0137", "milestoneId": "ms-137-1", "name": "lms-platform-setup-notes.pdf", "kind": "document", "sizeBytes": 1887436, "status": "READY", "uploadedAt": "2026-10-03T15:30:00+05:30", "archived": false },
+    { "id": "fl-137-2", "projectId": "prj-0137", "milestoneId": "ms-137-1", "name": "okta-saml-setup.png", "kind": "image", "sizeBytes": 943718, "status": "READY", "uploadedAt": "2026-10-03T15:32:00+05:30", "archived": false },
+    { "id": "fl-137-3", "projectId": "prj-0137", "milestoneId": "ms-137-2", "name": "hr-dashboard-walkthrough.mp4", "kind": "video", "sizeBytes": 192937984, "status": "READY", "uploadedAt": "2026-10-05T09:00:00+05:30", "archived": false },
+    { "id": "fl-142-1", "projectId": "prj-0142", "milestoneId": "ms-142-1", "name": "switch-architecture.pdf", "kind": "document", "sizeBytes": 3145728, "status": "READY", "uploadedAt": "2026-09-30T16:40:00+05:30", "archived": false },
+    { "id": "fl-142-2", "projectId": "prj-0142", "milestoneId": "ms-142-1", "name": "pilot-bank-matrix.xlsx", "kind": "document", "sizeBytes": 524288, "status": "READY", "uploadedAt": "2026-09-30T16:41:00+05:30", "archived": false },
+    { "id": "fl-142-3", "projectId": "prj-0142", "milestoneId": "ms-142-2", "name": "integration-build-notes.pdf", "kind": "document", "sizeBytes": 2621440, "status": "READY", "uploadedAt": "2026-10-05T08:40:00+05:30", "archived": false },
+    { "id": "fl-142-4", "projectId": "prj-0142", "milestoneId": "ms-142-2", "name": "uat-pack-draft.pdf", "kind": "document", "sizeBytes": 1572864, "status": "PROCESSING", "uploadedAt": "2026-10-05T09:55:00+05:30", "archived": false, "processingNote": "Virus scan in progress — usually a minute" },
+    { "id": "fl-142-5", "projectId": "prj-0142", "milestoneId": "ms-142-3", "name": "vendor-agreement.zip", "kind": "archive", "sizeBytes": 43008000, "status": "QUARANTINED", "uploadedAt": "2026-10-04T18:20:00+05:30", "archived": false, "quarantineNote": "Virus scanner offline when this was uploaded. The studio will release it after a manual check." },
+    { "id": "fl-140-3", "projectId": "prj-0140", "milestoneId": null, "name": "legacy-ledger-export.csv", "kind": "document", "sizeBytes": 839680, "status": "READY", "uploadedAt": "2026-09-28T11:00:00+05:30", "archived": true }
+  ],
+
+  "threads": [
+    {
+      "id": "t-0301",
+      "kind": "GROUP",
+      "title": "Payments ops — Razorpay settlement and webhooks",
+      "memberIds": ["u-ananya", "u-riya", "u-vikram"],
+      "projectId": null,
+      "unreadFor": ["u-ananya"],
+      "messages": [
+        { "id": "m-0301-1", "senderId": "u-riya", "at": "2026-10-05T03:49:00+05:30", "body": "Karthik, Ananya — this thread is for settlement and webhook questions that overlap both engagements. Project files stay in each project.", "attachments": [] },
+        { "id": "m-0301-2", "senderId": "u-karthik", "at": "2026-10-05T03:49:00+05:30", "body": "Useful. Our UPI adapter is still in staging; I want the same retry rules Ananya's reconciliation service already uses for duplicate captures.", "attachments": [] },
+        { "id": "m-0301-3", "senderId": "u-ananya", "at": "2026-10-05T03:49:00+05:30", "body": "Happy to share the webhook idempotency notes. Duplicate payment refunds are the case we keep hitting on settlement day.", "attachments": [] },
+        { "id": "m-0301-4", "senderId": "u-riya", "at": "2026-10-05T08:30:00+05:30", "body": "I'll post the shared retry checklist here after tomorrow's reconciliation review. Production changes still go through each project milestone.", "attachments": [] }
+      ]
+    },
+    {
+      "id": "t-0302",
+      "kind": "DIRECT",
+      "title": "Riya Kapoor",
+      "memberIds": ["u-ananya", "u-riya"],
+      "projectId": null,
+      "unreadFor": [],
+      "messages": [
+        { "id": "m-0302-1", "senderId": "u-riya", "at": "2026-10-05T08:05:00+05:30", "body": "Thanks — we're Menon PayTech based in Bengaluru; your reconciliation service is the reference we point other payments clients to.", "attachments": [] }
+      ]
+    },
+    {
+      "id": "t-0303",
+      "kind": "PROJECT",
+      "title": "Corporate LMS for 200 Employees",
+      "memberIds": ["u-priya", "u-riya", "u-vikram"],
+      "projectId": "prj-0137",
+      "unreadFor": ["u-priya"],
+      "messages": [
+        { "id": "m-0303-1", "senderId": "u-riya", "at": "2026-10-05T09:15:00+05:30", "body": "Mid-project payment is open now that the SAML dashboard is approved — approve milestone 3 anytime, the ₹20,880 is due 8 Oct.", "attachments": [] },
+        { "id": "m-0303-2", "senderId": "u-vikram", "at": "2026-10-05T09:40:00+05:30", "body": "Course builder demo on Friday; Malayalam subtitle samples will be in it.", "attachments": [] }
+      ]
+    },
+    {
+      "id": "t-0304",
+      "kind": "PROJECT",
+      "title": "UPI Switch Integration Layer",
+      "memberIds": ["u-karthik", "u-riya"],
+      "projectId": "prj-0142",
+      "unreadFor": [],
+      "messages": [
+        { "id": "m-0304-1", "senderId": "u-riya", "at": "2026-10-05T09:02:00+05:30", "body": "Integration layer approved — the ₹48,000 mid-project payment is open, due 8 Oct. Final payment unlocks after handover approval.", "attachments": [] }
+      ]
+    }
+  ],
+
+  "notifications": {
+    "metaByClient": { "u-ananya": { "totalCount": 32, "unreadCount": 32 }, "u-priya": { "totalCount": 9, "unreadCount": 3 }, "u-karthik": { "totalCount": 28, "unreadCount": 2 } },
+    "records": [
+      { "id": "n-001", "clientId": "u-ananya", "type": "INVOICE_READY", "entity": { "kind": "invoice", "id": "inv-0140-1" }, "title": "Invoice ready to download", "body": "Your invoice for Razorpay Settlement Reconciliation Engine (₹14,400.00) is ready.", "at": "2026-10-02T12:11:00+05:30", "read": false },
+      { "id": "n-002", "clientId": "u-ananya", "type": "MESSAGE_NEW", "entity": { "kind": "thread", "id": "t-0301" }, "title": "New message in Payments ops — Razorpay settlement and webhooks", "body": "Riya Kapoor: \"I'll post the shared retry checklist here after tomorrow's reconciliation review…\"", "at": "2026-10-05T08:30:00+05:30", "read": false },
+      { "id": "n-003", "clientId": "u-ananya", "type": "MESSAGE_NEW", "entity": { "kind": "thread", "id": "t-0301" }, "title": "New message in Payments ops — Razorpay settlement and webhooks", "body": "Karthik Menon: \"Useful. Our UPI adapter is still in staging…\"", "at": "2026-10-05T03:49:00+05:30", "read": false },
+      { "id": "n-004", "clientId": "u-ananya", "type": "PROGRESS_UPDATE", "entity": { "kind": "project", "id": "prj-0140" }, "title": "Daily update — retry queue simulator", "body": "Webhook retry & idempotency layer: retry queue simulator passes the duplicate-capture case list.", "at": "2026-10-05T09:30:00+05:30", "read": false },
+      { "id": "n-005", "clientId": "u-ananya", "type": "DELIVERABLE_READY", "entity": { "kind": "project", "id": "prj-0140" }, "title": "Delivery waiting for your approval", "body": "Webhook retry & idempotency layer — approve or request a revision by 12 Oct, 9:30 AM.", "at": "2026-10-05T09:30:00+05:30", "read": false },
+      { "id": "n-006", "clientId": "u-ananya", "type": "REQUEST_STATUS", "entity": { "kind": "request", "id": "r-0188" }, "title": "Checkout UI polish for storefront is under review", "body": "The studio has started reviewing your request.", "at": "2026-10-05T09:00:00+05:30", "read": true },
+      { "id": "n-007", "clientId": "u-priya", "type": "PAYMENT_DUE", "entity": { "kind": "payment", "id": "pay-137-2" }, "title": "Mid-project payment due 8 Oct", "body": "₹20,880.00 for Corporate LMS for 200 Employees.", "at": "2026-10-05T10:06:00+05:30", "read": false },
+      { "id": "n-008", "clientId": "u-priya", "type": "QUOTE_SENT", "entity": { "kind": "quote", "id": "q-0115" }, "title": "Quote NL-QTE-2026-0115 is ready", "body": "Malayalam–English Bilingual CMS — ₹96,500.00, valid until 12 Oct.", "at": "2026-10-05T09:40:00+05:30", "read": false },
+      { "id": "n-009", "clientId": "u-karthik", "type": "PAYMENT_DUE", "entity": { "kind": "payment", "id": "pay-142-2" }, "title": "Mid-project payment due 8 Oct", "body": "₹48,000.00 for UPI Switch Integration Layer.", "at": "2026-10-05T09:01:00+05:30", "read": false }
+    ]
+  },
+
+  "activity": {
+    "byClient": {
+      "u-priya": [
+        { "day": "2026-10-05", "events": [ { "type": "LOGIN", "count": 7, "collapsed": true }, { "type": "PAYMENT_DUE", "title": "Mid-project payment opened", "at": "2026-10-05T10:06:00+05:30" } ] },
+        { "day": "2026-10-04", "events": [ { "type": "PROFILE_UPDATED", "title": "Profile phone number updated", "at": "2026-10-04T18:22:00+05:30" }, { "type": "LOGIN", "count": 2, "collapsed": true } ] },
+        { "day": "2026-09-20", "events": [ { "type": "PASSWORD_CHANGED", "title": "Password changed", "at": "2026-09-20T11:00:00+05:30" } ] },
+        { "day": "2026-09-12", "events": [ { "type": "2FA_DISABLED", "title": "Two-factor authentication disabled", "at": "2026-09-12T09:30:00+05:30" } ] }
+      ]
+    },
+    "sessions": [
+      { "id": "s-1", "clientId": "u-priya", "device": "Chrome · macOS", "current": true, "lastActiveAt": "2026-10-05T10:00:00+05:30", "location": "Kochi, IN" },
+      { "id": "s-2", "clientId": "u-priya", "device": "Safari · iPhone", "current": false, "lastActiveAt": "2026-10-04T21:12:00+05:30", "location": "Kochi, IN" },
+      { "id": "s-3", "clientId": "u-priya", "device": "Firefox · Windows", "current": false, "lastActiveAt": "2026-10-01T14:45:00+05:30", "location": "Bangalore, IN" }
+    ]
+  },
+
+  "dashboardSummaries": {
+    "u-ananya": {
+      "hero": { "primary": { "kind": "AWAITING_YOU", "label": "One action will unlock your workspace", "cta": { "label": "Complete checkout", "href": "/billing/checkout/pay-140-2" } } },
+      "money": { "invoicedMinor": 1440000, "pendingMinor": 1920000 },
+      "vitals": { "openRequests": 1, "activeProjects": 1, "pendingQuotes": 0, "unreadMessages": 6, "notifications": 32 },
+      "pipeline": { "active": 1, "done": 0, "requests": 1, "quotes": 0 },
+      "awaitingYou": [
+        { "kind": "PENDING_PAYMENT", "label": "Pending payment", "amountMinor": 1920000, "href": "/billing/checkout/pay-140-2" },
+        { "kind": "UNREAD_MESSAGES", "label": "Unread messages", "count": 6, "href": "/messages" },
+        { "kind": "NOTIFICATIONS", "label": "Notifications", "count": 32, "href": "/notifications" }
+      ],
+      "workbenchTabs": { "quotes": 0, "payNow": 0, "projects": 1, "inbox": 2 }
+    },
+    "u-priya": {
+      "hero": { "primary": { "kind": "AWAITING_YOU", "label": "Two things are waiting for you", "cta": { "label": "Pay ₹20,880 now", "href": "/billing/checkout/pay-137-2" } } },
+      "money": { "invoicedMinor": 1044000, "pendingMinor": 2088000 },
+      "vitals": { "openRequests": 1, "activeProjects": 1, "pendingQuotes": 1, "unreadMessages": 2, "notifications": 3 },
+      "pipeline": { "active": 1, "done": 0, "requests": 1, "quotes": 1 },
+      "awaitingYou": [
+        { "kind": "PENDING_PAYMENT", "label": "Pending payment", "amountMinor": 2088000, "href": "/billing/checkout/pay-137-2" },
+        { "kind": "QUOTE_AWAITING", "label": "Quote awaiting your signature", "href": "/quotes/q-0115" },
+        { "kind": "DELIVERY_REVIEW", "label": "No delivery waiting", "href": null }
+      ],
+      "workbenchTabs": { "quotes": 1, "payNow": 1, "projects": 1, "inbox": 1 }
+    },
+    "u-karthik": {
+      "hero": { "primary": { "kind": "AWAITING_YOU", "label": "One payment is open now", "cta": { "label": "Pay ₹48,000 now", "href": "/billing/checkout/pay-142-2" } } },
+      "money": { "invoicedMinor": 3600000, "pendingMinor": 4800000 },
+      "vitals": { "openRequests": 0, "activeProjects": 1, "pendingQuotes": 0, "unreadMessages": 0, "notifications": 2 },
+      "pipeline": { "active": 1, "done": 0, "requests": 0, "quotes": 0 },
+      "awaitingYou": [
+        { "kind": "PENDING_PAYMENT", "label": "Pending payment", "amountMinor": 4800000, "href": "/billing/checkout/pay-142-2" }
+      ],
+      "workbenchTabs": { "quotes": 0, "payNow": 1, "projects": 1, "inbox": 1 }
+    }
+  }
+}

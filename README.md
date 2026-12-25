@@ -1,36 +1,59 @@
-# nestlancer-ui-client
+# Nestlancer UI — Client Portal design kit
 
-A redesign brief + build kit for the **Nestlancer client portal** — the screens a paying client sees after
-sign-in (dashboard, requests, quotes, projects, billing, messages, files, notifications, profile, settings).
+A design kit for rebuilding the **Nestlancer client portal** on the shadcn/ui stack, in the same spirit as the sibling `nestlancer-ui` kit (public website): one backend analysis, one questionnaire, one design folder whose `PROMPT.md` is the master brief an AI agent (or a designer) executes.
 
-This folder mirrors the structure of [`nestlancer-ui`](../nestlancer-ui/) (the marketing-site kit) so the two
-share language and handoff conventions, but it is scoped to the **client dashboard** and re-anchored on the
-real client rather than an "enterprise procurement" framing.
+**What this kit is for:** the client dashboard a paying client of the studio uses every week — requests, quotes, projects, milestones, payments, invoices, messages, notifications, profile, settings. The marketing website and the studio admin are **out of scope** here.
 
-## How this folder maps to `nestlancer-ui`
+---
 
-| `nestlancer-ui` | `nestlancer-ui-client` | Purpose |
-|---|---|---|
-| `1-BACKEND-ANALYSIS.md` | `1-CLIENT-PORTAL-API-ANALYSIS.md` | Client-role API surface, statuses, rules, anti-invention ledger |
-| `2-QUESTIONNAIRE.md` / `.html` | `2-CLIENT-DASHBOARD-QUESTIONNAIRE.md` | The brief (also at repo root `questionnaire.md`) |
-| `design/COLOR-SYSTEM.md` | `design/COLOR-SYSTEM.md` | Brand-consistent Deep Teal Studio tokens, portal-tuned |
-| `design/PROMPT.md` | `design/PROMPT.md` | **Master prompt** that builds the portal from the decisions |
-| `design/FILL-IN.md` | `design/FILL-IN.md` | Studio facts to populate honest sample content |
-| `design/audit.mjs` + `package.json` | `design/audit.mjs` + `package.json` | axe-core + pixel-contrast verification |
+## The flow (same as `nestlancer-ui`)
 
-## Files in this folder
-- `1-CLIENT-PORTAL-API-ANALYSIS.md` — what the UI must work with (client role only).
-- `2-CLIENT-DASHBOARD-QUESTIONNAIRE.md` — the redesign brief.
-- `DECISIONS.md` — every decision, the default chosen, and *why*; plus the anti-invention ledger.
-- `design/COLOR-SYSTEM.md` — tokens, type, density, dark parity, a11y pairs.
-- `design/PROMPT.md` — the single self-contained prompt guiding an LLM to **hand-author** the portal, one screen at a time (no generation scripts).
-- `design/FILL-IN.md` — facts only you supply.
-- `design/tokens.json` — machine-readable tokens (light + dark, densities).
-- `design/COMPONENTS.md` — component inventory with states.
-- `design/package.json`, `design/audit.mjs` — verification.
+1. **Read** `1-BACKEND-ANALYSIS.md` — what the backend really offers the portal (statuses, payment gating, message rules, endpoint map, gaps).
+2. **Fill** `2-QUESTIONNAIRE.md` (or open `2-QUESTIONNAIRE.html`) — tick boxes, skip freely. Every question has a *suggested* answer; questions marked **needed** shape the result most. Four decisions are already locked (see `design/DECISIONS.md`).
+3. **Run** `design/PROMPT.md` as the task for an AI coding agent (Arena Agent Mode, Claude Code, Cursor, Codex). It reads the analysis, the questionnaire answers, the screenshots in `design/refs/`, the Swagger specs and the fixtures, then builds the portal family by family, stopping once for your approval.
+4. **Check** the result with `design/audit.mjs` and the checks in `PROMPT.md` §8, then read `design/HANDOFF.md`.
 
-## How to use
-1. Read `DECISIONS.md` and the questionnaire; adjust anything in `questionnaire.answers.md`.
-2. Hand `design/PROMPT.md` to an AI coding agent (or Arena Agent Mode) inside this folder.
-3. Run `npm install && npx playwright install chromium` then `node design/audit.mjs` to verify a11y + contrast.
-4. Iterate screen-by-screen; keep the brand tokens and the "next action first" principle intact.
+---
+
+## What's in the kit
+
+| Path | What it is |
+|---|---|
+| `1-BACKEND-ANALYSIS.md` | The client-portal cut of the backend: verified statuses, rules that shape screens, endpoint map, what the API cannot do yet |
+| `2-QUESTIONNAIRE.md` / `.html` | The questionnaire (same questions, plain + printable form) |
+| `design/PROMPT.md` | **The master build prompt** — this wins over everything else in the repo |
+| `design/TECH-STACK.md` | The shadcn research digest (3 references analysed) + the locked stack contract |
+| `design/COLOR-SYSTEM.md` | The locked colour system: portal blue ramp mapped to shadcn tokens, light + dark, AA-safe statuses |
+| `design/FILL-IN.md` | Facts only the owner can fill in. Blanks stay off the pages |
+| `design/DECISIONS.md` | Decisions already made, with reasons. The agent appends its own |
+| `design/fixtures/` | Seed data shaped like the real API records, pinned to **Mon 5 Oct 2026**, where every number adds up |
+| `design/refs/` | The 45 original client-portal screenshots (the current UI, verbatim) + a map to the HTML snapshots, research report and Swagger specs in the sibling repo |
+| `design/audit.mjs` | Playwright + axe audit at 1440 / 768 / 390 px, light or dark, with screenshots |
+| `design/package.json` | `npm run setup` installs what `audit.mjs` needs |
+
+---
+
+## The five decisions already locked
+
+Recorded with reasons in `design/DECISIONS.md`; the questionnaire lets you override any of them:
+
+1. **Deliverable:** **UI templates only, not an application** (2026-12-25) — self-contained static HTML templates in `templates/`, one per family, offline-capable, vanilla-JS interactions. The Next.js app phase comes later (D6).
+2. **Stack (target app phase):** Next.js 16 (App Router) + shadcn/ui (classic Radix flavour) + TanStack Table/Query + Recharts + react-hook-form + zod + nuqs.
+3. **Process:** one opinionated design system built family-by-family (no variant lab).
+4. **Colour:** the portal blue ramp (`#465fff`) mapped onto proper shadcn tokens with AA-safe status text.
+5. **Scope:** the signed-in client portal only (families F03–F22 of the sibling lab; auth screens F01/F02 and public Explore F23 are separate later work).
+
+The questionnaire was **self-answered** on the owner's instruction (2026-12-25) under the templates-only directive — see `2-QUESTIONNAIRE.md`.
+
+---
+
+## Where the inputs came from
+
+| Source | Used for |
+|---|---|
+| `nestlancer-api-public` @ `b7516e8` (2026-10-04) | Every rule, status, endpoint and form limit in the analysis |
+| `ui-designing-client-dashboard` (45 screenshots, 57 HTML snapshots, Swagger specs, research report C1–C20 / A1–A15 / KEEP) | The current-UI baseline, the fix list and the content lock |
+| `nestlancer-ui` (public-site kit) | The kit structure, the questionnaire style and the craft bar |
+| shadcn.io / satnaing-shadcn-admin · shadcnstore Chronicle · shadcnblocks Admin Kit | The stack decision and the 2026 dashboard patterns (see `design/TECH-STACK.md`) |
+
+Do not share client or admin data publicly. The screenshots and fixtures are a historical, non-production snapshot; no form, payment or account action was submitted during capture.
