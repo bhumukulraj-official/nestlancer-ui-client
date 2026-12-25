@@ -22,6 +22,8 @@ A design kit for rebuilding the **Nestlancer client portal** on the shadcn/ui st
 | `1-BACKEND-ANALYSIS.md` | The client-portal cut of the backend: verified statuses, rules that shape screens, endpoint map, what the API cannot do yet |
 | `2-QUESTIONNAIRE.md` / `.html` | The questionnaire (same questions, plain + printable form) |
 | `design/PROMPT.md` | **The master build prompt** — this wins over everything else in the repo |
+| `design/TEMPLATE-ANALYSIS.md` | Page-by-page anatomy of the three shadcn references (from their source code): screen inventories, the ten DNA rules, the page-in-page inventory |
+| `design/DESIGN-SOURCES.md` | Curated online design/development sources (Gate T): theme-verification tools, block libraries, dev-craft patterns, per-family shortlist |
 | `design/TECH-STACK.md` | The shadcn research digest (3 references analysed) + the locked stack contract |
 | `design/COLOR-SYSTEM.md` | The locked colour system: portal blue ramp mapped to shadcn tokens, light + dark, AA-safe statuses |
 | `design/FILL-IN.md` | Facts only the owner can fill in. Blanks stay off the pages |
@@ -44,6 +46,20 @@ Recorded with reasons in `design/DECISIONS.md`; the questionnaire lets you overr
 5. **Scope:** the signed-in client portal only (families F03–F22 of the sibling lab; auth screens F01/F02 and public Explore F23 are separate later work).
 
 The questionnaire was **self-answered** on the owner's instruction (2026-12-25) under the templates-only directive — see `2-QUESTIONNAIRE.md`.
+
+---
+
+## Install the Claude skill
+
+The kit is packaged per the **Agent Skills open standard** (a folder with a `SKILL.md`: YAML `name` + `description` frontmatter, instructions body under 500 lines, progressive disclosure into the kit's own files). Claude loads only the metadata at startup and reads the full skill when the task matches, or when invoked directly.
+
+| Where | How |
+|---|---|
+| Claude Code (this project) | Already in place: `.claude/skills/nestlancer-portal-templates/SKILL.md`. Start Claude Code in the repo root; it loads when relevant, or type `/nestlancer-portal-templates`. |
+| Claude Code (any project) | Copy the `nestlancer-portal-templates/` folder into that project's `.claude/skills/` — or into `~/.claude/skills/` to make it personal across all projects. |
+| claude.ai / Claude API | Zip the skill folder and upload it through Settings → Capabilities/Skills, or the `/v1/skills` endpoint. |
+
+The skill compresses the kit: read order, workflow with the one approval stop, hard constraints (paise/IST/gating/`COMPLETED` semantics/banned words), the component contracts, and the 9/10 rubric — everything else it points at lives here in the kit.
 
 ---
 

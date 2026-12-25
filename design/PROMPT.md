@@ -9,7 +9,8 @@ You are in the `nestlancer-ui-client` kit. This folder, `design/`, holds your ma
 | File | Use |
 |---|---|
 | `PROMPT.md` | This brief. It wins over anything else in the repo |
-| `TEMPLATE-ANALYSIS.md` | **Read twice.** Page-by-page anatomy of the three shadcn references, from their source code: every screen they ship, the widget/table/sheet patterns, the ten DNA rules, the page-in-page inventory. This is what the last run missed |
+| `design/TEMPLATE-ANALYSIS.md` | **Read twice.** Page-by-page anatomy of the three shadcn references, from their source code: every screen they ship, the widget/table/sheet patterns, the ten DNA rules, the page-in-page inventory. This is what the last run missed |
+| `design/DESIGN-SOURCES.md` | Curated online design/development sources (Gate T): theme-verification tools, block libraries, dev-craft patterns, per-family shortlist |
 | `TECH-STACK.md` | The research digest + the locked stack contract (the later app phase) |
 | `COLOR-SYSTEM.md` | The locked colour system (portal blue ramp, shadcn tokens, light + dark). Use these; do not invent hues |
 | `FILL-IN.md` | Facts from the owner. May still be blank — blanks stay off the pages |
@@ -27,7 +28,7 @@ You are in the `nestlancer-ui-client` kit. This folder, `design/`, holds your ma
 
 **Stop for approval exactly once: after stage 3 (shell + proof screen).** At every other choice, decide, write the decision and reason in `design/DECISIONS.md`, and continue. After approval, work to the end without stopping.
 
-1. **Read, in this order:** `1-BACKEND-ANALYSIS.md` → **`TEMPLATE-ANALYSIS.md` (twice — once before, once after the screenshots)** → `COLOR-SYSTEM.md` → the questionnaire answers → `fixtures/payment-plans.json` → the `refs/README.md` map → **every screenshot in `refs/screenshots/`** → the Swagger spec for a family right before you build that family. If you cannot view images, say so now: this work cannot be judged from code.
+1. **Read, in this order:** `1-BACKEND-ANALYSIS.md` → **`TEMPLATE-ANALYSIS.md` (twice — once before, once after the screenshots)** → `DESIGN-SOURCES.md` (consult per family at Gate T) → `COLOR-SYSTEM.md` → the questionnaire answers → `fixtures/payment-plans.json` → the `refs/README.md` map → **every screenshot in `refs/screenshots/`** → the Swagger spec for a family right before you build that family. If you cannot view images, say so now: this work cannot be judged from code.
 2. **Write down the system.** Create `design/DESIGN.md` from §4 + `COLOR-SYSTEM.md` (component contracts: PageHeader, Widget anatomy, table shell, states, keyboard layer) and `design/COPY.md` from §2 and §7: every state's exact wording, in order. Read the headings of `COPY.md` alone — they must tell the whole story.
 3. **Build the shell + proof-screen template** from §5: sidebar + header + ⌘K palette + tokens + dark mode + the Dashboard Overview F03, at 1440 and 390 px, light and dark. Look at all four, fix what is wrong, repeat. **STOP.** Show the screenshots and up to three choices you are unsure about.
 4. **Build everything else** in §5, family by family, in the questionnaire's chosen order (default: money first). Before each family: read its Swagger spec + its screenshots + its TEMPLATE-ANALYSIS mapping; after each: look at it at 1440 and 390 px, light and dark, and **apply the rubric (§10) to it before moving on**.

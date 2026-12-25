@@ -42,5 +42,13 @@ The first run of the prompt produced good pages but rated **3/10**. Root cause f
 
 On owner instruction ("answer yourself"), all 33 questions were answered in `2-QUESTIONNAIRE.md` under the D6 directive. Defaults kept everywhere except the mechanism answers D6 requires and Q26 (templates location). The HTML form (`2-QUESTIONNAIRE.html`) remains the blank printable version; the `.md` is canonical for answers.
 
+## D9 — Claude skill packaging + curated design sources (Gate T) · **2026-12-25**
+
+Owner asked to (a) research great design/development practice for building these templates with the prompts, and (b) package the kit as a Claude `SKILL.md` (standard professional practice for reusing Claude LLM skills). Added:
+
+- `.claude/skills/nestlancer-portal-templates/SKILL.md` — Agent Skills standard: frontmatter `name` (matches folder) + third-person `description` (what + when, ≤1024 chars), body under 500 lines, progressive disclosure into the kit files. Install paths (project `/.claude/skills/`, personal `~/.claude/skills/`, claude.ai/API upload) documented in the README.
+- `design/DESIGN-SOURCES.md` — the Gate-T research file: theme-verification tools (tweakcn contrast checker, shadcn/create presets, Strict Themes' DESIGN.md-for-agents pattern), block libraries (official blocks, shadcnblocks, shadcn.io, Origin UI/COSS, ReUI, Magic UI/Aceternity/Velora), the 2026 theming workflow (OKLCH, `@theme inline`, single `--radius` derivation), eight dev-craft patterns to recreate in vanilla CSS/JS (container queries, `@starting-style` fades, fixed-height view switching, URL-state visuals, designed column bands, pinned/reconciled data, mono tabular numerals, keyboard layer), and a per-family Gate-T shortlist. Rules: read-and-recreate, never link; palette stays locked.
+- `PROMPT.md` file table + read order updated to include it.
+
 ---
 
