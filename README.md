@@ -1,75 +1,42 @@
-# Nestlancer UI — Client Portal design kit
+# Nestlancer client portal — planning workspace
 
-A design kit for rebuilding the **Nestlancer client portal** on the shadcn/ui stack, in the same spirit as the sibling `nestlancer-ui` kit (public website): one backend analysis, one questionnaire, one design folder whose `PROMPT.md` is the master brief an AI agent (or a designer) executes.
+**Status:** Planning only · created 26 December 2026. There is no frontend application, installed dependency, live API connection, or approved final visual system in this directory.
 
-**What this kit is for:** the client dashboard a paying client of the studio uses every week — requests, quotes, projects, milestones, payments, invoices, messages, notifications, profile, settings. The marketing website and the studio admin are **out of scope** here.
+This workspace is for a **client portal for one studio serving many clients**, not a freelancer marketplace or the studio's internal admin console. The client journey is request → studio quote → legal acceptance → deposit → project/milestones → delivery review/revisions → payments and completion. Screens and actions must reflect the client's actual permissions.
 
----
+## Start here
 
-## The flow (same as `nestlancer-ui`)
+1. [Decisions and unresolved approvals](docs/DECISIONS.md) — a proposal is not an approval.
+2. [UI resource analysis](docs/UI-RESOURCE-ANALYSIS.md) — Satnaing Shadcn Admin, Chronicle, Shadcnblocks Admin Kit, Tailwind CSS and TailUI; evidence boundaries and what to borrow.
+3. [Design direction](docs/DESIGN-DIRECTION.md) — proposed navigation, layouts, type, states, responsive behaviour and accessibility.
+4. [Screen map](docs/SCREEN-MAP.md) — original client screenshots, historical `F03–F22` previews and missing preview families.
+5. [API and action map](docs/API-ACTION-MAP.md) — method/path references, client permission gates, money units and endpoint caveats.
+6. [Implementation plan](docs/IMPLEMENTATION-PLAN.md) — gated sequence for future implementation, not a claim that it has been built.
 
-1. **Read** `1-BACKEND-ANALYSIS.md` — what the backend really offers the portal (statuses, payment gating, message rules, endpoint map, gaps).
-2. **Fill** `2-QUESTIONNAIRE.md` (or open `2-QUESTIONNAIRE.html`) — tick boxes, skip freely. Every question has a *suggested* answer; questions marked **needed** shape the result most. Four decisions are already locked (see `design/DECISIONS.md`).
-3. **Run** `design/PROMPT.md` as the task for an AI coding agent (Arena Agent Mode, Claude Code, Cursor, Codex). It reads the analysis, the questionnaire answers, the screenshots in `design/refs/`, the Swagger specs and the fixtures, then builds the portal family by family, stopping once for your approval.
-4. **Check** the result with `design/audit.mjs` and the checks in `PROMPT.md` §8, then read `design/HANDOFF.md`.
+## Source of truth and privacy
 
----
+| Evidence | Where to look | How to treat it |
+| --- | --- | --- |
+| Running gateway contract | `GET /docs-all-json` on the authorized Nestlancer gateway | Authoritative when available; do not contact production or submit data without authorization. |
+| Checked-in contract | `../nestlancer-api-public/docs/api/openapi-merged.json` | Reviewable mirror at backend commit `b7516e8`; 532 paths / 624 methods; can lag the running gateway. |
+| Implementation checks | `../nestlancer-api-public/gateway/src/`, `services/`, `prisma/schema/` | Check authorization, status transitions, money units and DTO validation; a route's existence is not permission to expose it. |
+| Original client captures | `../ui-designing-client-dashboard/Nestlancer-clients-screenshots/clients/` | 45 private WebP screenshots. **Do not publish, copy into fixtures, or reproduce client/admin data.** |
+| Historical prototype | `../ui-designing-client-dashboard/final-product/` | 20 local HTML previews (`F03–F22`) with sample numbers and demo-only interactions; visual reference, not backend proof. |
+| Marketing design proposal | `../nestlancer-ui/design/COLOR-SYSTEM.md` | Proposes teal/navy for marketing and a future client hub. The existing portal/previews use another blue direction. Neither is approved for this build merely by existing. |
 
-## What's in the kit
+The OpenAPI document's `servers.url` **and** its path keys both contain `/api/v1`; do not concatenate both prefixes. Reconfirm the actual gateway's URL, authentication and response envelopes before implementing a client.
 
-| Path | What it is |
-|---|---|
-| `1-BACKEND-ANALYSIS.md` | The client-portal cut of the backend: verified statuses, rules that shape screens, endpoint map, what the API cannot do yet |
-| `2-QUESTIONNAIRE.md` / `.html` | The questionnaire (same questions, plain + printable form) |
-| `design/PROMPT.md` | **The master build prompt** — this wins over everything else in the repo |
-| `design/TEMPLATE-ANALYSIS.md` | Page-by-page anatomy of the three shadcn references (from their source code): screen inventories, the ten DNA rules, the page-in-page inventory |
-| `design/DESIGN-SOURCES.md` | Curated online design/development sources (Gate T): theme-verification tools, block libraries, dev-craft patterns, per-family shortlist |
-| `design/TECH-STACK.md` | The shadcn research digest (3 references analysed) + the locked stack contract |
-| `design/COLOR-SYSTEM.md` | The locked colour system: portal blue ramp mapped to shadcn tokens, light + dark, AA-safe statuses |
-| `design/FILL-IN.md` | Facts only the owner can fill in. Blanks stay off the pages |
-| `design/DECISIONS.md` | Decisions already made, with reasons. The agent appends its own |
-| `design/fixtures/` | Seed data shaped like the real API records, pinned to **Mon 5 Oct 2026**, where every number adds up |
-| `design/refs/` | The 45 original client-portal screenshots (the current UI, verbatim) + a map to the HTML snapshots, research report and Swagger specs in the sibling repo |
-| `design/audit.mjs` | Playwright + axe audit at 1440 / 768 / 390 px, light or dark, with screenshots |
-| `design/package.json` | `npm run setup` installs what `audit.mjs` needs |
+## Claude Code / Agent Skills
 
----
+- `CLAUDE.md` provides short, always-loaded project instructions.
+- `.claude/skills/nestlancer-client-ui/SKILL.md` is a project-local, task-specific Agent Skill. In Claude Code, open this directory as the project and invoke **`/nestlancer-client-ui`** for portal design, implementation or review tasks; Claude may also select it when relevant. Other LLM tools can read that skill and these documents as a handoff, but automatic discovery depends on the tool.
+- The skill is **not** authorization to build features, run production mutations, publish screenshots or make unresolved design decisions. Ask for explicit implementation scope when needed.
 
-## The five decisions already locked
+## Current gates
 
-Recorded with reasons in `design/DECISIONS.md`; the questionnaire lets you override any of them:
+1. Confirm the portal's approved color direction and typography. Preserve open alternatives in [DECISIONS.md](docs/DECISIONS.md).
+2. Choose one framework/router and one shadcn primitive family (Radix **or** Base UI) before scaffolding.
+3. Reconcile runtime `GET /docs-all-json` and permission-sensitive service logic before wiring writes.
+4. Use synthetic, non-identifying fixtures. Test responsive, loading/partial/error, keyboard, focus, contrast and reduced-motion states.
 
-1. **Deliverable:** **UI templates only, not an application** (2026-12-25) — self-contained static HTML templates in `templates/`, one per family, offline-capable, vanilla-JS interactions. The Next.js app phase comes later (D6).
-2. **Stack (target app phase):** Next.js 16 (App Router) + shadcn/ui (classic Radix flavour) + TanStack Table/Query + Recharts + react-hook-form + zod + nuqs.
-3. **Process:** one opinionated design system built family-by-family (no variant lab).
-4. **Colour:** the portal blue ramp (`#465fff`) mapped onto proper shadcn tokens with AA-safe status text.
-5. **Scope:** the signed-in client portal only (families F03–F22 of the sibling lab; auth screens F01/F02 and public Explore F23 are separate later work).
-
-The questionnaire was **self-answered** on the owner's instruction (2026-12-25) under the templates-only directive — see `2-QUESTIONNAIRE.md`.
-
----
-
-## Install the Claude skill
-
-The kit is packaged per the **Agent Skills open standard** (a folder with a `SKILL.md`: YAML `name` + `description` frontmatter, instructions body under 500 lines, progressive disclosure into the kit's own files). Claude loads only the metadata at startup and reads the full skill when the task matches, or when invoked directly.
-
-| Where | How |
-|---|---|
-| Claude Code (this project) | Already in place: `.claude/skills/nestlancer-portal-templates/SKILL.md`. Start Claude Code in the repo root; it loads when relevant, or type `/nestlancer-portal-templates`. |
-| Claude Code (any project) | Copy the `nestlancer-portal-templates/` folder into that project's `.claude/skills/` — or into `~/.claude/skills/` to make it personal across all projects. |
-| claude.ai / Claude API | Zip the skill folder and upload it through Settings → Capabilities/Skills, or the `/v1/skills` endpoint. |
-
-The skill compresses the kit: read order, workflow with the one approval stop, hard constraints (paise/IST/gating/`COMPLETED` semantics/banned words), the component contracts, and the 9/10 rubric — everything else it points at lives here in the kit.
-
----
-
-## Where the inputs came from
-
-| Source | Used for |
-|---|---|
-| `nestlancer-api-public` @ `b7516e8` (2026-10-04) | Every rule, status, endpoint and form limit in the analysis |
-| `ui-designing-client-dashboard` (45 screenshots, 57 HTML snapshots, Swagger specs, research report C1–C20 / A1–A15 / KEEP) | The current-UI baseline, the fix list and the content lock |
-| `nestlancer-ui` (public-site kit) | The kit structure, the questionnaire style and the craft bar |
-| shadcn.io / satnaing-shadcn-admin · shadcnstore Chronicle · shadcnblocks Admin Kit | The stack decision and the 2026 dashboard patterns (see `design/TECH-STACK.md`) |
-
-Do not share client or admin data publicly. The screenshots and fixtures are a historical, non-production snapshot; no form, payment or account action was submitted during capture.
+**No application code was created as part of this planning handoff.**
