@@ -1,0 +1,15 @@
+# Generated and local-only material; never put client secrets in the handoff.
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+.cache/
+.env
+.env.*
+!.env.example
+playwright-report/
+test-results/
+design/runs/
+*.zip
+.DS_Store

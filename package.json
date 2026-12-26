@@ -1,0 +1,16 @@
+{
+  "name": "nestlancer-client-portal-handoff",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Spec-only, offline-validatable handoff for a future 20-screen synthetic client portal prototype",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "validate": "node scripts/validate-fixtures.mjs && node scripts/validate-handoff.mjs",
+    "validate:fixtures": "node scripts/validate-fixtures.mjs",
+    "validate:handoff": "node scripts/validate-handoff.mjs",
+    "validate:spec-only": "npm run validate && node scripts/validate-spec-only.mjs"
+  }
+}

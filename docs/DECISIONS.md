@@ -1,39 +1,38 @@
-# Decision register
+# Decision register — prototype choices vs production approvals
 
-**Status:** Open proposals; no unrecorded approval is implied. Updated 26 December 2026.
+**Updated 26 December 2026.** The requester chose the **target** prototype scope and visual direction, then clarified this repository should be a **spec-only handoff ZIP** for another agent—not a frontend built here. An exploratory render generated the **synthetic** `design/refs/` images; its source is deliberately excluded. A prototype choice is **not** a production brand, API or release approval.
 
-Record an explicit user/stakeholder decision here before replacing `Open`. Include the date, rationale and affected files. The presence of a historical design, source repository or local preview does **not** resolve a decision.
-
-| ID | Decision needed | Evidence and choices | Status / next action |
+| ID | Decision | Recorded choice / evidence | Status and next action |
 | --- | --- | --- | --- |
-| D-01 | Portal brand palette | Original portal and upgraded `F03–F22` previews emphasize cobalt/navy; `../nestlancer-ui/design/COLOR-SYSTEM.md` proposes deep teal/navy for marketing and a future portal. Both need a cohesive light scheme and independently designed dark values if dark mode ships. | **Open.** Ask which direction is approved; do not silently adopt either. |
-| D-02 | Portal font system | Existing portal uses Outfit; Satnaing defaults to Inter with Manrope option; Chronicle uses Hanken Grotesk and JetBrains Mono; TailUI documentation uses Plus Jakarta Sans. Continuity suggests testing Outfit with a system fallback; consider a mono face for IDs and tabular numbers. | **Open.** Compare actual copy and numerals at mobile, zoom and long-string sizes; request approval. |
-| D-03 | Framework, router and interactive primitives | Satnaing: Vite/React/TanStack Router with Radix shadcn primitives. Chronicle: Next.js/React with Base UI shadcn primitives. TailUI documentation source: Vue. The backend does not dictate the frontend stack. | **Open.** Choose one runtime/router and **one** accessible primitive family; do not blindly mix Radix and Base UI internals or paste Vue code into React. |
-| D-04 | Final client navigation | Candidate: Overview; Work (Requests, Quotes, Projects); Communication (Messages, Notifications); Money (Billing/Payments, Invoices); Files; Account (Profile, Settings). Public Explore links may remain separate. Original labels should not change casually. | **Open.** Validate terminology with the owner and representative client tasks before freezing IA. |
-| D-05 | Appearance and dark-mode persistence | Existing screenshots/previews demonstrate dark styling; `users/preferences` DTO covers notifications and privacy, **not a theme field**. | **Open.** Choose launch scope and where preference persists; do not claim API-persisted theme without a verified endpoint. |
-| D-06 | API environment, auth and launch strategy | Committed OpenAPI mirror is not automatically the runtime contract; production access, session mechanism, cross-origin policy and test/staging environment have not been granted in this workspace. | **Open.** Before integration, obtain an authorized environment and verify `GET /docs-all-json`, gateway guards, auth flow and client-specific permissions. Never use real client credentials in planning files. |
-| D-07 | Data and privacy policy for design/testing | Original WebP screenshots contain client/admin data; local HTML previews are historical sample data and include some demo-only actions. | **Open for implementation specifics.** Default now: synthetic fixtures only, no copying sensitive records, no publishing screenshot data. Agree on approved fixtures and retention before tests. |
-| D-08 | External components and licenses | Satnaing, Chronicle and TailUI source are MIT; Shadcnblocks Admin Kit is paid and its live demo was blocked. Its terms restrict redistribution of components/substantial derivatives separate from an end product. | **Deferred.** No purchase or paid-code incorporation is required by this plan; evaluate license and actual UI before proposing use. |
-| D-09 | File/document experience | Client media APIs, quote/contract PDF, invoices and payment documents exist; a generic `GET /documents/mine` appears in a historical brief but **not** in the committed OpenAPI mirror. | **Open.** Define a consolidated Files UX only after checking the runtime contract and access rules. Do not promise an unsupported all-documents endpoint. |
-| D-10 | Scope of the first release | The historical preview covers `F03–F22`; auth (`F01–F02`) and public Explore (`F23`) lack corresponding final-product preview pages. Write flows, payments and legal acceptance have different risk levels. | **Open.** Confirm phase-one screen list and read-only vs write-capable milestones before coding. |
+| **D-01** | Portal palette | The requester selected **refined portal blue**, continuous with historical F03–F22: Chronicle's hierarchy + Satnaing's compact navigation and tables. Exact light roles are in [VISUAL-REFERENCE.md](VISUAL-REFERENCE.md) and [`design/tokens.json`](../design/tokens.json). The separate marketing repo proposes teal/navy. | **Selected for next fixture prototype only.** Production palette/brand and dark pairs remain open; do not claim a final brand approval. |
+| **D-02** | Typography | Outfit matches the historical portal and the synthetic captures; a system fallback is specified. Competing references use Inter/Manrope, Hanken Grotesk and Plus Jakarta Sans. | **Prototype recommendation, not independently user-approved.** Validate real copy, numerals, localization and zoom before production approval. |
+| **D-03** | Framework/router/primitives | A suggested next-agent baseline is Vite + React + TypeScript + React Router and semantic CSS/Tailwind. Native accessible controls or **one** consistent primitive family (Radix **or** Base UI) can be used. | **Recommendation, not a user-selected production stack.** This archive contains no app package or source. Next agent should document its choice and avoid mixing incompatible primitives or copying Vue code. |
+| **D-04** | Navigation and terminology | Target prototype groups: Workspace (Overview, screen index/search), Work (Requests, Projects, Quotes), Communication (Messages, Notifications), Money (Billing/Payments, Invoices), Account (Profile, Settings, Files). One studio, not a workspace switcher. | **Selected as prototype skeleton** in [PAGE-SKELETONS.md](PAGE-SKELETONS.md); production IA/labels and public Explore placement remain open for owner/client review. |
+| **D-05** | Appearance and theme persistence | Selected prototype references are **light**. The inspected `users/preferences` DTO has privacy/notifications, not a theme field. | **Dark theme and persistence open.** Do not claim server-stored appearance or copy light status colors into dark mode. |
+| **D-06** | API, auth and launch environment | The committed backend mirror is supporting evidence, not an authorized runtime contract. No staging account, session strategy, cross-origin policy or live environment was supplied for this handoff. | **Open for integration.** Prototype target is **no live API**; obtain authorization and reconcile `GET /docs-all-json` plus guards/DTOs before production work. |
+| **D-07** | Data and privacy | The requester selected a **fixture-driven** prototype; the bundled data uses generic names, `.invalid` email, zero phone, fictional amounts and **metadata-only files**. Original 45 captures may contain private client/admin data. | **Confirmed for this handoff/prototype:** use only bundled synthetic data, no copying original records, real UTRs, proofs, credentials or signed PDFs. Future retention/testing policy still needs approval. |
+| **D-08** | External components/licensing | Inspected Satnaing, Chronicle and TailUI open-source examples have MIT sources; Shadcnblocks is paid and its live UI was **not** visually verified. | **Deferred.** No paid kit/code is included or required. Evaluate license and fit before purchase or incorporation. |
+| **D-09** | Documents and Files | The fixture demonstrates a consolidated *visual* library of metadata; project/media/quote/invoice/receipt scopes differ. No universal `GET /documents/mine` is proven in the committed mirror. | **Prototype presentation only.** Production aggregation, ownership and preview/download endpoints remain open until runtime contract review. |
+| **D-10** | Screen scope and release boundary | The requester selected **all 20 historical F03–F22 families** for a future fixture prototype. F01/F02 auth and F23 public Explore lack these final-product previews. | **Confirmed prototype target.** Not a first-release or write-capability approval; auth/Explore and legal/payment integrations remain outside this prototype. |
+| **D-11** | Delivery form for this directory | The requester clarified **handoff files only** and chose a **downloadable archive** for another LLM agent. | **Confirmed.** Keep docs, machine-readable screen map/tokens/schema, synthetic fixture, validation scripts and synthetic visual captures; **no app source, UI dependency tree or running app** in the final archive. |
 
-## Confirmed constraints (not aesthetic approvals)
+## Invariants not overridden by a design choice
 
-- This is a **single-studio client experience**; studio-admin controls do not belong in client UI.
-- A submitted quote is not the same as a draft, a completed milestone may await review, and a submitted bank transfer may await verification.
-- The running gateway's `GET /docs-all-json` is authoritative when authorized access is available; the committed OpenAPI mirror and source are supporting evidence.
-- Client-side display rules never replace backend eligibility or authorization checks.
-- The screenshots and historical previews are references, not permission to reuse real records or assert demo controls work against the API.
+- Nestlancer is **one studio serving clients**, not a freelancer marketplace or multi-tenant SaaS admin.
+- Real client permissions and eligibility come from server state/guards. A historical preview or a fixture action does not grant access.
+- Dashboard-summary upstream `null` ≠ zero. Request budget fields are **rupees**; quote/payment fields are often **integer paise**.
+- Client quote lists exclude studio `DRAFT`/`PENDING`. Acceptance requires terms, legal name and ISO date; project provisioning can remain pending and starts at `PENDING_PAYMENT` when created.
+- Offline proof submission can be `PENDING_VERIFICATION`, **not Paid**. `canPay=false` is a gate, not a due-date formatting choice.
+- Direct studio support is allowed; arbitrary peer DM and group creation/member management are not general client actions. No generic “Approve request,” “Toggle Public” or client “New project.”
+- User privacy/notification overrides and notification-delivery settings have distinct DTOs; the merged OpenAPI appears inconsistent for `PATCH /users/preferences`. No consolidated `/documents/mine` is established.
 
-## Decision entry template
+## Template for future decisions
 
 ```text
-ID:
-Status: Approved / Deferred / Rejected
-Date:
-Decider:
+ID / date / decider:
+Status: prototype-selected / production-approved / deferred / rejected
 Choice and rationale:
+Scope (prototype vs production):
 Constraints and accessibility checks:
-Affected docs/routes/components:
-Evidence / approval reference:
+Affected artifacts and evidence:
 ```

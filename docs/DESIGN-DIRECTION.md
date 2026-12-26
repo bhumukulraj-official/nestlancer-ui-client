@@ -1,6 +1,6 @@
-# Proposed client-portal design direction
+# Client-portal design rationale and production gates
 
-**Status: design proposal, not approved brand or implementation code.** Refer to [DECISIONS.md](DECISIONS.md) for palette, font, framework, primitive family and navigation gates. This direction synthesizes the inspected UI resources with Nestlancer's screenshots, local previews and client-only backend capabilities.
+**Status:** this file preserves the earlier design rationale. The requester subsequently selected **refined portal blue** for a **future fixture prototype**; the definitive prototype visuals/tokens are now [VISUAL-REFERENCE.md](VISUAL-REFERENCE.md) and [`design/tokens.json`](../design/tokens.json), with all 20 page anatomies in [PAGE-SKELETONS.md](PAGE-SKELETONS.md). There is **no frontend source in this handoff**. Production brand, stack, dark mode and navigation approval remain distinct decisions in [DECISIONS.md](DECISIONS.md). The guidance below synthesizes inspected UI resources with historical screenshots/previews and client-only backend capabilities.
 
 ## Product promise and page hierarchy
 
@@ -8,7 +8,7 @@ A client should be able to answer, in under a minute: **What is happening with m
 
 **Proposed desktop frame:** persistent, compact navigation rail; top row with page context/breadcrumb, restrained search, messages/notifications and account; bounded readable main column; optional contextual rail only on pages where it explains payment gates, document status or actions. Do not force equal-width KPI cards across the page. Each page starts with a clear title, a short status sentence and **one** primary action when action is available. Follow with a primary work area and subordinate context.
 
-**Proposed hierarchy (labels remain open, D-04):**
+**Prototype hierarchy selected; production labels remain open (D-04):**
 
 - Overview — cross-journey status and “Awaiting you” queue.
 - Work — Requests, Quotes, Projects; within a project: Overview, Progress, Milestones, Deliverables, Messages, Files.
@@ -24,8 +24,8 @@ Keep routes stable or redirect when reorganizing labels. Messages should go dire
 | Layer | Guidance | Source and check |
 | --- | --- | --- |
 | Surfaces | Quiet page canvas, distinct content surface, light separators, low-elevation cards. Use spacing and typographic order before colored panels. | Chronicle's scannability + Satnaing's restraint; validate with payment tables and long quote terms. |
-| Color | Define *semantic roles* before hex: `page`, `surface`, `surface-raised`, `foreground`, `muted-foreground`, `border`, `input`, `brand-action`, `brand-action-foreground`, `focus`, `info`, `success`, `warning`, `danger`, and each status text/background/border pair. A semantic status is a label, not only a tint. | **D-01 open.** Do not copy Chronicle cobalt or the proposed teal/navy palette automatically. Test actual combinations in both themes. |
-| Typography | Calm display heading; highly legible 14–16 px body and forms; smaller metadata only if contrast and zoom remain comfortable; tabular numerals and appropriate grouping for money. Consider Outfit continuity before other fonts. | **D-02 open.** Inter/Manrope, Hanken Grotesk/JetBrains Mono and Plus Jakarta Sans are references, not approvals. Limit font downloads and test Devanagari/localized text if required. |
+| Color | Define *semantic roles* before hex: `page`, `surface`, `surface-raised`, `foreground`, `muted-foreground`, `border`, `input`, `brand-action`, `brand-action-foreground`, `focus`, `info`, `success`, `warning`, `danger`, and each status text/background/border pair. A semantic status is a label, not only a tint. | **D-01 selected for fixture prototype:** use [the refined-blue tokens](../design/tokens.json), not Chronicle's exact palette or marketing teal. Production brand/dark pairs are still open; test real combinations in each shipped theme. |
+| Typography | Calm display heading; highly legible 14–16 px body and forms; smaller metadata only if contrast and zoom remain comfortable; tabular numerals and appropriate grouping for money. Consider Outfit continuity before other fonts. | **D-02 prototype recommendation:** Outfit + system fallback. Production font approval remains open; the other families are references, not approvals. Limit font downloads and test Devanagari/localized text if required. |
 | Shape & spacing | One small/medium radius scale; 4/8/12/16/24/32 px spacing rhythm as a **candidate**; restrained shadows. Form controls should feel tactile without oversized SaaS decoration. | Tailwind utilities after tokens, not arbitrary one-off hex/radius strings. |
 | Icons & imagery | Lucide-style outline icons can support a label, but never replace it on consequential actions. Use generic, synthetic avatars and file thumbnails in demos. | Satnaing/Chronicle icon consistency; privacy guard on the original 45 captures. |
 | States & motion | Crisp hover/pressed/focus/disabled/saving/confirmation states; subtle transitions where they aid comprehension; honor `prefers-reduced-motion`. | Do not use animation to imply a payment is settled before verification. |

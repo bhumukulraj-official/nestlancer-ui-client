@@ -1,6 +1,6 @@
-# Implementation plan (future, gated)
+# Implementation plan — downstream prototype, then gated production integration
 
-**Current scope: planning only.** This file is a proposed execution plan, not a claim that a frontend, test suite, API integration or design approval exists. User authorization to create this workspace **does not** authorize production calls, real payment/signature submissions, app scaffolding or modifications to sibling repositories. Agree on a build scope and the open decisions before phase P2/P3.
+**Current handoff: specifications only.** The requester selected a **future 20-family fixture prototype** and **refined portal blue**; implementation instructions for the next agent are in [BUILD-BRIEF.md](BUILD-BRIEF.md). This archive has **no frontend application**. The numbered P0–P7 phases below are the **later production/integration path**, not prerequisites for the no-API fixture prototype and not evidence that staging, a test suite, API integration or final brand approval exists. No live payments/signatures, production calls or sibling-repository edits are authorized by this archive.
 
 ## Order of work and exit gates
 
@@ -54,4 +54,4 @@ Keep a small acceptance row in work tickets/PRs: **screen → user goal → scre
 - **Historical observations:** the older Nestlancer UI research reported outages and contrast issues at capture time. Re-test in a newly authorized environment before describing them as current incidents.
 - **File-library API gap:** media and generated PDFs exist separately; no all-documents listing is proven. A truthful composite UI may need a backend change; block or narrow the screen if necessary.
 
-**Next action for the owner:** review the decision register and confirm the initial build scope, visual system, framework and authorized staging environment. This plan itself makes no production changes.
+**Next action for the owner:** give this handoff archive and [BUILD-BRIEF.md](BUILD-BRIEF.md) to the implementation agent for the selected **no-API, 20-family fixture prototype**. Keep production palette/auth/stack/runtime decisions in [DECISIONS.md](DECISIONS.md) open until a separate authorized integration project; no staging or production change is made here.

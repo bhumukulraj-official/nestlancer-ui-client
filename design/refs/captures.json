@@ -1,0 +1,266 @@
+{
+  "source": "Synthetic fixture-driven reference capture; no private client records",
+  "date": "2026-12-26",
+  "viewportNotes": "Desktop 1440 x 900; mobile 390 x 844; full-page except modal captures",
+  "captures": [
+    {
+      "file": "screen-index-desktop.png",
+      "route": "/screens",
+      "width": 1440,
+      "height": 900,
+      "fullPage": true
+    },
+    {
+      "file": "F03-overview-desktop.png",
+      "route": "/dashboard",
+      "width": 1440,
+      "height": 900,
+      "fullPage": true
+    },
+    {
+      "file": "F04-global-search-desktop.png",
+      "route": "/search",
+      "width": 1440,
+      "height": 900,
+      "fullPage": true
+    },
+    {
+      "file": "F05-requests-hub-desktop.png",
+      "route": "/requests",
+      "width": 1440,
+      "height": 900,
+      "fullPage": true
+    },
+    {
+      "file": "F06-new-request-desktop.png",
+      "route": "/requests/new",
+      "width": 1440,
+      "height": 900,
+      "fullPage": true
+    },
+    {
+      "file": "F07-request-detail-desktop.png",
+      "route": "/requests/req-community",
+      "width": 1440,
+      "height": 900,
+      "fullPage": true
+    },
+    {
+      "file": "F08-projects-list-desktop.png",
+      "route": "/projects",
+      "width": 1440,
+      "height": 900,
+      "fullPage": true
+    },
+    {
+      "file": "F09-project-detail-desktop.png",
+      "route": "/projects/proj-storefront",
+      "width": 1440,
+      "height": 900,
+      "fullPage": true
+    },
+    {
+      "file": "F10-quotes-list-desktop.png",
+      "route": "/quotes",
+      "width": 1440,
+      "height": 900,
+      "fullPage": true
+    },
+    {
+      "file": "F11-quote-detail-desktop.png",
+      "route": "/quotes/quote-community",
+      "width": 1440,
+      "height": 900,
+      "fullPage": true
+    },
+    {
+      "file": "F12-messages-inbox-desktop.png",
+      "route": "/messages",
+      "width": 1440,
+      "height": 900,
+      "fullPage": true
+    },
+    {
+      "file": "F13-message-thread-desktop.png",
+      "route": "/messages/thread/thread-storefront",
+      "width": 1440,
+      "height": 900,
+      "fullPage": true
+    },
+    {
+      "file": "F14-billing-center-desktop.png",
+      "route": "/payments",
+      "width": 1440,
+      "height": 900,
+      "fullPage": true
+    },
+    {
+      "file": "F15-payment-methods-desktop.png",
+      "route": "/payments/methods",
+      "width": 1440,
+      "height": 900,
+      "fullPage": true
+    },
+    {
+      "file": "F16-checkout-desktop.png",
+      "route": "/payments/pay-booking-deposit/checkout",
+      "width": 1440,
+      "height": 900,
+      "fullPage": true
+    },
+    {
+      "file": "F17-payment-status-desktop.png",
+      "route": "/payments/pay-ops-reporting/status",
+      "width": 1440,
+      "height": 900,
+      "fullPage": true
+    },
+    {
+      "file": "F18-invoices-desktop.png",
+      "route": "/invoices",
+      "width": 1440,
+      "height": 900,
+      "fullPage": true
+    },
+    {
+      "file": "F19-notifications-desktop.png",
+      "route": "/notifications",
+      "width": 1440,
+      "height": 900,
+      "fullPage": true
+    },
+    {
+      "file": "F20-profile-desktop.png",
+      "route": "/profile",
+      "width": 1440,
+      "height": 900,
+      "fullPage": true
+    },
+    {
+      "file": "F21-settings-desktop.png",
+      "route": "/settings",
+      "width": 1440,
+      "height": 900,
+      "fullPage": true
+    },
+    {
+      "file": "F22-files-library-desktop.png",
+      "route": "/settings/files",
+      "width": 1440,
+      "height": 900,
+      "fullPage": true
+    },
+    {
+      "file": "F03-overview-mobile.png",
+      "route": "/dashboard",
+      "width": 390,
+      "height": 844,
+      "fullPage": true
+    },
+    {
+      "file": "F05-requests-hub-mobile.png",
+      "route": "/requests",
+      "width": 390,
+      "height": 844,
+      "fullPage": true
+    },
+    {
+      "file": "F06-new-request-mobile.png",
+      "route": "/requests/new",
+      "width": 390,
+      "height": 844,
+      "fullPage": true
+    },
+    {
+      "file": "F09-project-detail-mobile.png",
+      "route": "/projects/proj-storefront",
+      "width": 390,
+      "height": 844,
+      "fullPage": true
+    },
+    {
+      "file": "F11-quote-detail-mobile.png",
+      "route": "/quotes/quote-community",
+      "width": 390,
+      "height": 844,
+      "fullPage": true
+    },
+    {
+      "file": "F13-message-thread-mobile.png",
+      "route": "/messages/thread/thread-storefront",
+      "width": 390,
+      "height": 844,
+      "fullPage": true
+    },
+    {
+      "file": "F16-checkout-mobile.png",
+      "route": "/payments/pay-booking-deposit/checkout",
+      "width": 390,
+      "height": 844,
+      "fullPage": true
+    },
+    {
+      "file": "F22-files-library-mobile.png",
+      "route": "/settings/files",
+      "width": 390,
+      "height": 844,
+      "fullPage": true
+    },
+    {
+      "file": "F06-new-request-filled-desktop.png",
+      "route": "/requests/new",
+      "width": 1440,
+      "height": 900,
+      "fullPage": true
+    },
+    {
+      "file": "F09-project-detail-deliverables-desktop.png",
+      "route": "/projects/proj-storefront?tab=deliverables",
+      "width": 1440,
+      "height": 900,
+      "fullPage": true
+    },
+    {
+      "file": "F11-quote-detail-outline-desktop.png",
+      "route": "/quotes/quote-community",
+      "width": 1440,
+      "height": 900,
+      "fullPage": true
+    },
+    {
+      "file": "F16-checkout-bank-mobile.png",
+      "route": "/payments/pay-booking-deposit/checkout",
+      "width": 390,
+      "height": 844,
+      "fullPage": true
+    },
+    {
+      "file": "F17-payment-status-completed-desktop.png",
+      "route": "/payments/pay-storefront-deposit/status",
+      "width": 1440,
+      "height": 900,
+      "fullPage": true
+    },
+    {
+      "file": "F17-payment-status-locked-desktop.png",
+      "route": "/payments/pay-storefront-design/status",
+      "width": 1440,
+      "height": 900,
+      "fullPage": true
+    },
+    {
+      "file": "F18-invoices-preview-desktop.png",
+      "route": "/invoices",
+      "width": 1440,
+      "height": 900,
+      "fullPage": false
+    },
+    {
+      "file": "F22-files-preview-desktop.png",
+      "route": "/settings/files",
+      "width": 1440,
+      "height": 900,
+      "fullPage": false
+    }
+  ]
+}

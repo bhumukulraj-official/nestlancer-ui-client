@@ -1,6 +1,6 @@
 # UI resource analysis → Nestlancer design choices
 
-**Planning evidence, 26 December 2026.** This is a screen-and-interaction analysis, **not** a recommendation to import a complete admin template. Nestlancer is a studio-to-client portal, so a pattern is useful only if it helps a client understand the work, its owner, its next step, and its permissions. The original 45 screenshots and 20 local `F03–F22` previews were examined separately from the third-party resources. Do not interpret any prototype data or action as confirmed backend behaviour.
+**Planning evidence, 26 December 2026.** This comparison predates the user's selection of **refined portal blue for the fixture prototype**; use [VISUAL-REFERENCE.md](VISUAL-REFERENCE.md) and [PAGE-SKELETONS.md](PAGE-SKELETONS.md) for the current build target. It is a screen-and-interaction analysis, **not** a recommendation to import a complete admin template. Nestlancer is a studio-to-client portal, so a pattern is useful only if it helps a client understand the work, its owner, its next step, and its permissions. The original 45 screenshots and 20 local `F03–F22` previews were examined separately from the third-party resources. Do not interpret any prototype data or action as confirmed backend behaviour.
 
 ## What was actually inspected
 

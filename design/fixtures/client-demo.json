@@ -1,0 +1,127 @@
+{
+  "meta": {
+    "label": "SYNTHETIC DEMO DATA — NOT A CLIENT ACCOUNT",
+    "asOf": "2026-12-26",
+    "timezone": "Asia/Kolkata",
+    "currency": "INR",
+    "moneyStorage": "integer paise, except request budget fields ending in Rupees",
+    "network": "none; mutations are local, in-memory demonstrations"
+  },
+  "client": {
+    "id": "demo-client",
+    "displayName": "Demo Client",
+    "email": "client@example.invalid",
+    "company": "Sample workspace",
+    "avatar": "DC",
+    "role": "CLIENT",
+    "phone": "+91 00000 00000",
+    "bio": "A sample profile used only to demonstrate the client workspace."
+  },
+  "requests": [
+    {"id":"req-storefront","title":"Storefront experience refresh","category":"Web development","status":"CONVERTED_TO_PROJECT","description":"Refresh a small online shop with a clearer catalogue, faster checkout and accessible product pages.","budgetMinRupees":130000,"budgetMaxRupees":210000,"createdAt":"2026-10-14","updatedAt":"2026-11-04","preferredStart":"2026-11-01","deadline":"2027-02-20","requirements":["Product catalogue","Accessible checkout","Order confirmation"],"quoteId":"quote-storefront","projectId":"proj-storefront"},
+    {"id":"req-community","title":"Community member portal","category":"Web application","status":"QUOTED","description":"A calm member portal for events, resources and account self-service.","budgetMinRupees":90000,"budgetMaxRupees":160000,"createdAt":"2026-12-08","updatedAt":"2026-12-22","preferredStart":"2027-01-15","deadline":"2027-04-20","requirements":["Event registration","Member directory","Resource library"],"quoteId":"quote-community","projectId":null},
+    {"id":"req-ops","title":"Operations reporting dashboard","category":"Web application","status":"CONVERTED_TO_PROJECT","description":"Create a readable reporting dashboard for a sample operations team with exports and monthly summaries.","budgetMinRupees":170000,"budgetMaxRupees":250000,"createdAt":"2026-09-12","updatedAt":"2026-10-20","preferredStart":"2026-10-20","deadline":"2027-01-20","requirements":["Role-based reports","CSV export","Monthly summaries"],"quoteId":"quote-ops","projectId":"proj-ops"},
+    {"id":"req-booking","title":"Appointment booking flow","category":"Web development","status":"CONVERTED_TO_PROJECT","description":"Make appointment booking simple on mobile with confirmation and rescheduling.","budgetMinRupees":75000,"budgetMaxRupees":115000,"createdAt":"2026-12-01","updatedAt":"2026-12-18","preferredStart":"2027-01-03","deadline":"2027-03-15","requirements":["Mobile-first booking","Confirmation emails","Rescheduling"],"quoteId":"quote-booking","projectId":"proj-booking"},
+    {"id":"req-identity","title":"Product identity starter kit","category":"Branding","status":"CONVERTED_TO_PROJECT","description":"Establish a simple visual identity and practical usage guide for a sample product.","budgetMinRupees":55000,"budgetMaxRupees":90000,"createdAt":"2026-06-03","updatedAt":"2026-07-25","preferredStart":"2026-06-20","deadline":"2026-08-01","requirements":["Visual identity","Usage guide"],"quoteId":"quote-identity","projectId":"proj-identity"},
+    {"id":"req-brand","title":"Brand system for a new service","category":"Branding","status":"SUBMITTED","description":"Explore a flexible identity, tone of voice and small set of launch assets for a new service.","budgetMinRupees":45000,"budgetMaxRupees":85000,"createdAt":"2026-12-21","updatedAt":"2026-12-21","preferredStart":"2027-01-20","deadline":"2027-03-01","requirements":["Logo directions","Tone of voice","Launch assets"],"quoteId":null,"projectId":null},
+    {"id":"req-onboarding","title":"New user onboarding page","category":"UI/UX design","status":"DRAFT","description":"A draft idea for a friendlier first-run experience and a lightweight welcome checklist.","budgetMinRupees":30000,"budgetMaxRupees":60000,"createdAt":"2026-12-24","updatedAt":"2026-12-24","preferredStart":"2027-02-01","deadline":"2027-03-31","requirements":["Welcome flow","Checklist"],"quoteId":null,"projectId":null}
+  ],
+  "quotes": [
+    {"id":"quote-community","requestId":"req-community","projectId":null,"title":"Community member portal proposal","status":"VIEWED","sentAt":"2026-12-22","validUntil":"2027-01-08","totalPaise":13200000,"depositPaise":3960000,"summary":"A private member area with events, a resource library and account controls.","lineItems":[{"label":"Discovery and information architecture","amountPaise":2800000},{"label":"Interface design and implementation","amountPaise":7800000},{"label":"Testing and handover","amountPaise":2600000}],"schedule":[{"label":"Deposit","amountPaise":3960000},{"label":"Milestone review","amountPaise":5280000},{"label":"Final handover","amountPaise":3960000}]},
+    {"id":"quote-storefront","requestId":"req-storefront","projectId":"proj-storefront","title":"Storefront experience refresh","status":"ACCEPTED","sentAt":"2026-10-24","validUntil":"2026-11-10","totalPaise":18500000,"depositPaise":5550000,"summary":"An accessible storefront redesign and implementation in three stages.","lineItems":[{"label":"Discovery and research","amountPaise":3500000},{"label":"Design system and storefront","amountPaise":7500000},{"label":"Implementation and quality checks","amountPaise":7500000}],"schedule":[{"label":"Deposit","amountPaise":5550000},{"label":"Design review","amountPaise":7400000},{"label":"Final handover","amountPaise":5550000}]},
+    {"id":"quote-ops","requestId":"req-ops","projectId":"proj-ops","title":"Operations reporting dashboard","status":"ACCEPTED","sentAt":"2026-10-05","validUntil":"2026-10-25","totalPaise":22000000,"depositPaise":6600000,"summary":"Readable reporting, export and role-aware information hierarchy.","lineItems":[{"label":"Discovery and data mapping","amountPaise":4400000},{"label":"Reporting interface","amountPaise":12000000},{"label":"Testing and handover","amountPaise":5600000}],"schedule":[{"label":"Deposit","amountPaise":6600000},{"label":"Reporting review","amountPaise":8800000},{"label":"Final handover","amountPaise":6600000}]},
+    {"id":"quote-booking","requestId":"req-booking","projectId":"proj-booking","title":"Appointment booking flow","status":"ACCEPTED","sentAt":"2026-12-11","validUntil":"2026-12-28","totalPaise":9600000,"depositPaise":2880000,"summary":"Mobile-first booking, confirmation and rescheduling screens.","lineItems":[{"label":"User journey and wireframes","amountPaise":2200000},{"label":"Booking interface and integration","amountPaise":5400000},{"label":"Testing and release support","amountPaise":2000000}],"schedule":[{"label":"Deposit","amountPaise":2880000},{"label":"Booking review","amountPaise":3840000},{"label":"Final handover","amountPaise":2880000}]},
+    {"id":"quote-identity","requestId":"req-identity","projectId":"proj-identity","title":"Product identity starter kit","status":"ACCEPTED","sentAt":"2026-06-10","validUntil":"2026-06-30","totalPaise":7500000,"depositPaise":2250000,"summary":"A concise visual identity with files and a practical usage guide.","lineItems":[{"label":"Research and direction","amountPaise":1500000},{"label":"Identity design","amountPaise":4000000},{"label":"Guidelines and handover","amountPaise":2000000}],"schedule":[{"label":"Deposit","amountPaise":2250000},{"label":"Design review","amountPaise":3000000},{"label":"Final handover","amountPaise":2250000}]}
+  ],
+  "projects": [
+    {"id":"proj-storefront","quoteId":"quote-storefront","title":"Storefront experience refresh","status":"IN_PROGRESS","category":"Web development","progress":64,"startedAt":"2026-11-04","targetAt":"2027-02-20","summary":"The first stage is complete. Your design-system review is ready; later payments remain locked until the studio opens them.","nextStep":"Review the design deliverable","nextPath":"/projects/proj-storefront?tab=deliverables","accent":"blue"},
+    {"id":"proj-ops","quoteId":"quote-ops","title":"Operations reporting dashboard","status":"REVIEW","category":"Web application","progress":92,"startedAt":"2026-10-20","targetAt":"2027-01-20","summary":"The reporting module is ready for your review. A transfer for the previous installment is awaiting studio verification.","nextStep":"Review the reporting module","nextPath":"/projects/proj-ops?tab=deliverables","accent":"violet"},
+    {"id":"proj-booking","quoteId":"quote-booking","title":"Appointment booking flow","status":"PENDING_PAYMENT","category":"Web development","progress":0,"startedAt":"2026-12-18","targetAt":"2027-03-15","summary":"Your quote is accepted. The project is waiting for its deposit before work starts.","nextStep":"Review the deposit","nextPath":"/payments/pay-booking-deposit/checkout","accent":"amber"},
+    {"id":"proj-identity","quoteId":"quote-identity","title":"Product identity starter kit","status":"COMPLETED","category":"Branding","progress":100,"startedAt":"2026-06-21","targetAt":"2026-08-01","summary":"The identity guide and final files were delivered in this sample project.","nextStep":"View final files","nextPath":"/settings/files","accent":"mint"}
+  ],
+  "milestones": [
+    {"id":"ms-storefront-discovery","projectId":"proj-storefront","title":"Discovery and information architecture","status":"APPROVED","dueAt":"2026-11-25","order":1,"description":"Requirements, sitemap and content priorities agreed."},
+    {"id":"ms-storefront-design","projectId":"proj-storefront","title":"Design system and storefront","status":"READY_FOR_REVIEW","dueAt":"2026-12-29","order":2,"description":"Review the design deliverable before the next stage starts."},
+    {"id":"ms-storefront-build","projectId":"proj-storefront","title":"Implementation and quality checks","status":"LOCKED","dueAt":"2027-02-20","order":3,"description":"Opens after the design review and studio handoff."},
+    {"id":"ms-ops-mapping","projectId":"proj-ops","title":"Discovery and data mapping","status":"APPROVED","dueAt":"2026-11-05","order":1,"description":"Reporting goals and data mapping complete."},
+    {"id":"ms-ops-reporting","projectId":"proj-ops","title":"Reporting interface","status":"READY_FOR_REVIEW","dueAt":"2026-12-30","order":2,"description":"Your review of the reporting interface is needed."},
+    {"id":"ms-ops-handover","projectId":"proj-ops","title":"Testing and handover","status":"LOCKED","dueAt":"2027-01-20","order":3,"description":"Starts after feedback on the reporting interface."},
+    {"id":"ms-booking-discovery","projectId":"proj-booking","title":"User journey and wireframes","status":"LOCKED","dueAt":"2027-01-30","order":1,"description":"Work opens after the deposit is confirmed."},
+    {"id":"ms-booking-build","projectId":"proj-booking","title":"Booking interface","status":"LOCKED","dueAt":"2027-03-01","order":2,"description":"Opens after discovery."},
+    {"id":"ms-identity-direction","projectId":"proj-identity","title":"Research and direction","status":"APPROVED","dueAt":"2026-07-02","order":1,"description":"Complete."},
+    {"id":"ms-identity-design","projectId":"proj-identity","title":"Identity design and handover","status":"APPROVED","dueAt":"2026-07-25","order":2,"description":"Complete."}
+  ],
+  "deliverables": [
+    {"id":"del-storefront-sitemap","projectId":"proj-storefront","milestoneId":"ms-storefront-discovery","title":"Discovery sitemap","type":"PDF","status":"APPROVED","fileId":"file-sitemap","updatedAt":"2026-11-26","description":"Approved structure for the storefront."},
+    {"id":"del-storefront-ui","projectId":"proj-storefront","milestoneId":"ms-storefront-design","title":"Storefront design system","type":"Design files","status":"READY_FOR_REVIEW","fileId":"file-storefront","updatedAt":"2026-12-23","description":"Typography, components and product-page layouts."},
+    {"id":"del-ops-report","projectId":"proj-ops","milestoneId":"ms-ops-reporting","title":"Reporting interface preview","type":"PDF","status":"READY_FOR_REVIEW","fileId":"file-ops-report","updatedAt":"2026-12-24","description":"Dashboard and export flows ready for feedback."},
+    {"id":"del-ops-mapping","projectId":"proj-ops","milestoneId":"ms-ops-mapping","title":"Data map","type":"PDF","status":"APPROVED","fileId":"file-ops-map","updatedAt":"2026-11-06","description":"Approved data and access overview."},
+    {"id":"del-identity-guide","projectId":"proj-identity","milestoneId":"ms-identity-design","title":"Identity usage guide","type":"PDF","status":"APPROVED","fileId":"file-identity","updatedAt":"2026-07-27","description":"Final identity and application guide."}
+  ],
+  "payments": [
+    {"id":"pay-booking-deposit","projectId":"proj-booking","milestoneId":null,"label":"Project deposit","status":"CREATED","amountPaise":2880000,"canPay":true,"lockReason":null,"method":null,"dueAt":"2026-12-30","updatedAt":"2026-12-18"},
+    {"id":"pay-storefront-deposit","projectId":"proj-storefront","milestoneId":null,"label":"Project deposit","status":"COMPLETED","amountPaise":5550000,"canPay":false,"lockReason":null,"method":"Online payment","dueAt":"2026-11-08","updatedAt":"2026-11-07"},
+    {"id":"pay-storefront-design","projectId":"proj-storefront","milestoneId":"ms-storefront-design","label":"Design review installment","status":"CREATED","amountPaise":7400000,"canPay":false,"lockReason":"This installment opens after you review the design stage or the studio requests payment.","method":null,"dueAt":"2027-01-05","updatedAt":"2026-12-23"},
+    {"id":"pay-storefront-final","projectId":"proj-storefront","milestoneId":"ms-storefront-build","label":"Final handover installment","status":"CREATED","amountPaise":5550000,"canPay":false,"lockReason":"The final stage has not opened yet.","method":null,"dueAt":"2027-02-20","updatedAt":"2026-12-20"},
+    {"id":"pay-ops-deposit","projectId":"proj-ops","milestoneId":null,"label":"Project deposit","status":"COMPLETED","amountPaise":6600000,"canPay":false,"lockReason":null,"method":"Online payment","dueAt":"2026-10-25","updatedAt":"2026-10-23"},
+    {"id":"pay-ops-reporting","projectId":"proj-ops","milestoneId":"ms-ops-reporting","label":"Reporting installment","status":"PENDING_VERIFICATION","amountPaise":8800000,"canPay":false,"lockReason":"The studio is reviewing the sample transfer proof.","method":"Bank / UPI transfer","dueAt":"2026-12-27","updatedAt":"2026-12-25"},
+    {"id":"pay-ops-final","projectId":"proj-ops","milestoneId":"ms-ops-handover","label":"Final handover installment","status":"CREATED","amountPaise":6600000,"canPay":false,"lockReason":"Opens after the reporting review and final handover.","method":null,"dueAt":"2027-01-20","updatedAt":"2026-12-20"},
+    {"id":"pay-identity-final","projectId":"proj-identity","milestoneId":"ms-identity-design","label":"Final installment","status":"COMPLETED","amountPaise":2250000,"canPay":false,"lockReason":null,"method":"Online payment","dueAt":"2026-07-25","updatedAt":"2026-07-24"},
+    {"id":"pay-booking-attempt","projectId":"proj-booking","milestoneId":null,"label":"Previous checkout attempt","status":"FAILED","amountPaise":2880000,"canPay":false,"lockReason":"This attempt failed. Use the open deposit to retry.","method":"Online payment","dueAt":"2026-12-30","updatedAt":"2026-12-19"}
+  ],
+  "invoices": [
+    {"id":"inv-booking","projectId":"proj-booking","paymentId":"pay-booking-deposit","number":"DEMO-INV-001","title":"Booking flow deposit","status":"OPEN","amountPaise":2880000,"issuedAt":"2026-12-18","dueAt":"2026-12-30"},
+    {"id":"inv-storefront-deposit","projectId":"proj-storefront","paymentId":"pay-storefront-deposit","number":"DEMO-INV-002","title":"Storefront deposit","status":"PAID","amountPaise":5550000,"issuedAt":"2026-11-04","dueAt":"2026-11-08"},
+    {"id":"inv-storefront-design","projectId":"proj-storefront","paymentId":"pay-storefront-design","number":"DEMO-INV-003","title":"Design review installment","status":"NOT_DUE","amountPaise":7400000,"issuedAt":"2026-12-23","dueAt":"2027-01-05"},
+    {"id":"inv-ops-reporting","projectId":"proj-ops","paymentId":"pay-ops-reporting","number":"DEMO-INV-004","title":"Reporting installment","status":"PENDING_VERIFICATION","amountPaise":8800000,"issuedAt":"2026-12-20","dueAt":"2026-12-27"},
+    {"id":"inv-identity-final","projectId":"proj-identity","paymentId":"pay-identity-final","number":"DEMO-INV-005","title":"Identity final installment","status":"PAID","amountPaise":2250000,"issuedAt":"2026-07-20","dueAt":"2026-07-25"}
+  ],
+  "threads": [
+    {"id":"thread-support","title":"Nestlancer support","kind":"DIRECT","projectId":null,"unread":1,"updatedAt":"2026-12-26T09:40:00+05:30","preview":"We can help you with your next step.","members":["Demo Client","Nestlancer Studio"]},
+    {"id":"thread-storefront","title":"Storefront experience refresh","kind":"PROJECT","projectId":"proj-storefront","unread":2,"updatedAt":"2026-12-25T16:20:00+05:30","preview":"The design review files are ready.","members":["Demo Client","Nestlancer Studio"]},
+    {"id":"thread-ops","title":"Operations reporting dashboard","kind":"PROJECT","projectId":"proj-ops","unread":0,"updatedAt":"2026-12-24T14:15:00+05:30","preview":"Please review the reporting preview.","members":["Demo Client","Nestlancer Studio"]},
+    {"id":"thread-group","title":"Project updates","kind":"GROUP","projectId":null,"unread":0,"updatedAt":"2026-12-19T11:00:00+05:30","preview":"The studio will post shared updates here.","members":["Demo Client","Nestlancer Studio","Another sample client"]}
+  ],
+  "messages": [
+    {"id":"msg-1","threadId":"thread-support","sender":"studio","text":"Welcome to your sample workspace. If you need help finding a quote or invoice, reply here.","sentAt":"2026-12-23T10:20:00+05:30"},
+    {"id":"msg-2","threadId":"thread-support","sender":"client","text":"Thanks. Where can I see what needs my review?","sentAt":"2026-12-24T13:40:00+05:30"},
+    {"id":"msg-3","threadId":"thread-support","sender":"studio","text":"Use the Awaiting you section on Overview. We can help you with your next step.","sentAt":"2026-12-26T09:40:00+05:30"},
+    {"id":"msg-4","threadId":"thread-storefront","sender":"studio","text":"The design review files are ready. Please check the component preview and leave feedback in the project.","sentAt":"2026-12-25T16:20:00+05:30"},
+    {"id":"msg-5","threadId":"thread-storefront","sender":"client","text":"I will review the layout and type scale today.","sentAt":"2026-12-25T17:05:00+05:30"},
+    {"id":"msg-6","threadId":"thread-ops","sender":"studio","text":"The report filters and export flow are ready to review.","sentAt":"2026-12-24T14:15:00+05:30"},
+    {"id":"msg-7","threadId":"thread-ops","sender":"client","text":"The summary reads clearly. I will check the export next.","sentAt":"2026-12-24T16:10:00+05:30"},
+    {"id":"msg-8","threadId":"thread-group","sender":"studio","text":"The studio will post shared updates here. Clients cannot add or remove members.","sentAt":"2026-12-19T11:00:00+05:30"}
+  ],
+  "notifications": [
+    {"id":"note-quote","type":"quote","title":"A quote is ready for your decision","body":"Review the community portal scope, payment plan and terms.","path":"/quotes/quote-community","createdAt":"2026-12-26T09:10:00+05:30","read":false},
+    {"id":"note-design","type":"project","title":"A design deliverable is ready","body":"The storefront design system is waiting for your review.","path":"/projects/proj-storefront?tab=deliverables","createdAt":"2026-12-25T16:20:00+05:30","read":false},
+    {"id":"note-support","type":"message","title":"A new support reply arrived","body":"Your studio support thread has a new message.","path":"/messages/thread/thread-support","createdAt":"2026-12-26T09:40:00+05:30","read":false},
+    {"id":"note-booking","type":"payment","title":"Booking deposit is ready","body":"Review the deposit and available payment methods.","path":"/payments/pay-booking-deposit/checkout","createdAt":"2026-12-24T11:15:00+05:30","read":false},
+    {"id":"note-transfer","type":"payment","title":"Transfer proof received","body":"This sample transfer is awaiting studio verification; it is not paid yet.","path":"/payments/pay-ops-reporting/status","createdAt":"2026-12-25T10:10:00+05:30","read":true},
+    {"id":"note-request","type":"request","title":"Your request was received","body":"The sample brand request is under review.","path":"/requests/req-brand","createdAt":"2026-12-21T12:00:00+05:30","read":true},
+    {"id":"note-invoice","type":"invoice","title":"An invoice is available","body":"The booking deposit invoice is ready to review.","path":"/invoices","createdAt":"2026-12-18T09:00:00+05:30","read":true},
+    {"id":"note-identity","type":"project","title":"A project is complete","body":"Final sample identity files are ready in Files.","path":"/settings/files","createdAt":"2026-07-27T14:00:00+05:30","read":true}
+  ],
+  "files": [
+    {"id":"file-sitemap","name":"Discovery sitemap.pdf","type":"PDF","category":"Project file","projectId":"proj-storefront","size":"1.4 MB","updatedAt":"2026-11-26","color":"blue"},
+    {"id":"file-storefront","name":"Storefront components.fig","type":"Design","category":"Deliverable","projectId":"proj-storefront","size":"8.2 MB","updatedAt":"2026-12-23","color":"violet"},
+    {"id":"file-ops-report","name":"Reporting preview.pdf","type":"PDF","category":"Deliverable","projectId":"proj-ops","size":"2.8 MB","updatedAt":"2026-12-24","color":"blue"},
+    {"id":"file-ops-map","name":"Data mapping.pdf","type":"PDF","category":"Project file","projectId":"proj-ops","size":"960 KB","updatedAt":"2026-11-06","color":"mint"},
+    {"id":"file-identity","name":"Identity usage guide.pdf","type":"PDF","category":"Deliverable","projectId":"proj-identity","size":"3.6 MB","updatedAt":"2026-07-27","color":"amber"},
+    {"id":"file-quote","name":"Community proposal.pdf","type":"PDF","category":"Quote preview","projectId":null,"size":"620 KB","updatedAt":"2026-12-22","color":"violet"},
+    {"id":"file-invoice","name":"Booking deposit invoice.pdf","type":"PDF","category":"Invoice","projectId":"proj-booking","size":"248 KB","updatedAt":"2026-12-18","color":"blue"},
+    {"id":"file-brief","name":"Booking brief.pdf","type":"PDF","category":"Request attachment","projectId":"proj-booking","size":"730 KB","updatedAt":"2026-12-02","color":"mint"},
+    {"id":"file-proof","name":"Sample transfer proof.png","type":"Image","category":"Demo proof","projectId":"proj-ops","size":"84 KB","updatedAt":"2026-12-25","color":"amber"}
+  ],
+  "activity": [
+    {"id":"act-1","kind":"Account","title":"Signed in to demo workspace","at":"2026-12-26T09:30:00+05:30"},
+    {"id":"act-2","kind":"Project","title":"Viewed storefront design deliverable","at":"2026-12-25T17:00:00+05:30"},
+    {"id":"act-3","kind":"Payment","title":"Sample transfer proof submitted","at":"2026-12-25T10:10:00+05:30"},
+    {"id":"act-4","kind":"Quote","title":"Community portal quote sent","at":"2026-12-22T15:00:00+05:30"},
+    {"id":"act-5","kind":"Request","title":"Brand request submitted","at":"2026-12-21T12:00:00+05:30"}
+  ],
+  "preferences": {
+    "user": {"privacy":{"profileVisibility":"private","showEmail":false,"showPhone":false},"notifications":{"email":{"projectUpdates":true,"paymentReminders":true,"marketing":false,"digest":"weekly"},"push":{"messages":true,"projectUpdates":true}}},
+    "delivery": {"channels":{"project":{"email":true,"push":true,"inApp":true},"payments":{"email":true,"push":false,"inApp":true},"messages":{"email":false,"push":true,"inApp":true}},"quietHours":{"start":"22:00","end":"08:00","timezone":"Asia/Kolkata"}}
+  }
+}
