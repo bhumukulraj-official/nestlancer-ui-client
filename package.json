@@ -1,16 +1,32 @@
 {
-  "name": "nestlancer-client-portal-handoff",
+  "name": "nestlancer-client-portal",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Spec-only, offline-validatable handoff for a future 20-screen synthetic client portal prototype",
+  "description": "Fixture-driven Nestlancer client portal prototype (all 20 F03–F22 families) — no live API. Built from the spec-only handoff in docs/ + design/.",
   "engines": {
     "node": ">=20"
   },
   "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "typecheck": "tsc --noEmit",
     "validate": "node scripts/validate-fixtures.mjs && node scripts/validate-handoff.mjs",
     "validate:fixtures": "node scripts/validate-fixtures.mjs",
     "validate:handoff": "node scripts/validate-handoff.mjs",
     "validate:spec-only": "npm run validate && node scripts/validate-spec-only.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7"
   }
 }
